@@ -1,0 +1,2578 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Guía Definitiva para Tener tu Empresa en USA</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0a1628;
+    --navy2: #0f2040;
+    --blue: #1a3a6b;
+    --gold: #f5a623;
+    --gold2: #e8951a;
+    --white: #ffffff;
+    --light: #f4f7fc;
+    --gray: #8a9ab5;
+    --red: #e53e3e;
+    --green: #22c55e;
+    --page-w: 794px;
+    --page-h: 1123px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #1a1a2e;
+    font-family: 'DM Sans', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    gap: 30px;
+  }
+
+  /* ---- CTA FLOTANTE ---- */
+  .cta-float {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: var(--gold);
+    color: var(--navy);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 14px 22px;
+    border-radius: 50px;
+    text-decoration: none;
+    box-shadow: 0 8px 30px rgba(245,166,35,0.5);
+    z-index: 9999;
+    letter-spacing: 0.3px;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .cta-float:hover { transform: translateY(-3px); box-shadow: 0 12px 40px rgba(245,166,35,0.6); }
+
+  /* ---- PAGE ---- */
+  .page {
+    width: var(--page-w);
+    min-height: var(--page-h);
+    background: var(--white);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+    position: relative;
+    overflow: hidden;
+    page-break-after: always;
+  }
+
+  /* ---- HEADER BAR ---- */
+  .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    background: var(--navy);
+    font-size: 10px;
+    color: var(--gray);
+    letter-spacing: 0.5px;
+  }
+  .page-header .brand { color: var(--gold); font-weight: 700; font-size: 11px; }
+
+  /* ---- FOOTER BAR ---- */
+  .page-footer {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    background: var(--navy);
+    font-size: 10px;
+    color: var(--gray);
+  }
+  .page-footer .pnum {
+    background: var(--gold);
+    color: var(--navy);
+    font-weight: 700;
+    width: 26px; height: 26px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 11px;
+  }
+
+  /* ---- PAGE CONTENT ---- */
+  .page-content {
+    padding: 35px 45px 60px;
+  }
+
+  /* ---- COVER PAGE ---- */
+  .cover {
+    background: var(--navy);
+    min-height: var(--page-h);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+  }
+  .cover-bg {
+    position: absolute; inset: 0;
+    background: 
+      radial-gradient(ellipse at 80% 20%, rgba(245,166,35,0.15) 0%, transparent 50%),
+      radial-gradient(ellipse at 20% 80%, rgba(26,58,107,0.8) 0%, transparent 60%),
+      linear-gradient(135deg, #0a1628 0%, #0f2040 50%, #0a1628 100%);
+  }
+  .cover-grid {
+    position: absolute; inset: 0;
+    background-image: 
+      linear-gradient(rgba(245,166,35,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(245,166,35,0.04) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  .cover-accent {
+    position: absolute;
+    top: 0; left: 0;
+    width: 6px; height: 100%;
+    background: linear-gradient(to bottom, var(--gold), var(--gold2));
+  }
+  .cover-body {
+    position: relative;
+    z-index: 2;
+    padding: 60px 60px 40px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .cover-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(245,166,35,0.15);
+    border: 1px solid rgba(245,166,35,0.4);
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 600;
+    padding: 7px 16px;
+    border-radius: 50px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    width: fit-content;
+  }
+  .cover-eyebrow {
+    font-size: 13px;
+    color: var(--gold);
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+  .cover-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 58px;
+    font-weight: 900;
+    color: var(--white);
+    line-height: 1.1;
+    margin-bottom: 10px;
+  }
+  .cover-title span { color: var(--gold); }
+  .cover-subtitle {
+    font-size: 20px;
+    color: rgba(255,255,255,0.6);
+    font-weight: 300;
+    margin-bottom: 40px;
+    line-height: 1.5;
+  }
+  .cover-tagline {
+    font-size: 15px;
+    color: rgba(255,255,255,0.75);
+    line-height: 1.7;
+    max-width: 500px;
+    margin-bottom: 40px;
+  }
+  .cover-checks {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+  }
+  .cover-check {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: white;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: 50px;
+  }
+  .cover-check span { color: var(--green); font-size: 15px; }
+  .cover-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .cover-stat {
+    background: rgba(255,255,255,0.04);
+    padding: 18px 10px;
+    text-align: center;
+  }
+  .cover-stat .num {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--gold);
+  }
+  .cover-stat .lbl {
+    font-size: 10px;
+    color: rgba(255,255,255,0.5);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 3px;
+  }
+  .cover-footer {
+    position: relative;
+    z-index: 2;
+    padding: 20px 60px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .cover-footer .brand-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    color: var(--white);
+    font-weight: 700;
+  }
+  .cover-footer .brand-name span { color: var(--gold); }
+  .cover-footer .email {
+    font-size: 11px;
+    color: var(--gray);
+  }
+
+  /* ---- MODULE BADGE ---- */
+  .mod-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px; height: 52px;
+    background: var(--gold);
+    color: var(--navy);
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 900;
+    border-radius: 50%;
+    margin-bottom: 16px;
+  }
+
+  /* ---- SECTION TITLES ---- */
+  .section-tag {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold2);
+    margin-bottom: 8px;
+  }
+  h1.page-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 900;
+    color: var(--navy);
+    line-height: 1.2;
+    margin-bottom: 6px;
+  }
+  .page-subtitle {
+    font-size: 13px;
+    color: var(--gray);
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid var(--light);
+  }
+  h2.sec-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    color: var(--navy);
+    margin: 22px 0 12px;
+    font-weight: 700;
+  }
+  h3.sub-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--blue);
+    margin: 16px 0 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  p { font-size: 13px; color: #333; line-height: 1.7; margin-bottom: 10px; }
+
+  /* ---- QUOTE BOX ---- */
+  .quote-box {
+    background: var(--light);
+    border-left: 4px solid var(--gold);
+    padding: 14px 20px;
+    border-radius: 0 8px 8px 0;
+    margin: 16px 0;
+    font-style: italic;
+    font-size: 14px;
+    color: var(--navy);
+    font-weight: 500;
+    line-height: 1.6;
+  }
+  .quote-box .author {
+    font-size: 11px;
+    color: var(--gray);
+    font-style: normal;
+    margin-top: 6px;
+    font-weight: 600;
+  }
+
+  /* ---- TIP / INFO BOX ---- */
+  .tip-box {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-left: 4px solid var(--blue);
+    padding: 14px 18px;
+    border-radius: 0 8px 8px 0;
+    margin: 14px 0;
+    font-size: 12.5px;
+    color: var(--navy);
+    line-height: 1.6;
+  }
+  .tip-box strong { color: var(--blue); }
+
+  /* ---- WARNING BOX ---- */
+  .warn-box {
+    background: #fff5f5;
+    border: 1px solid #fed7d7;
+    border-left: 4px solid var(--red);
+    padding: 14px 18px;
+    border-radius: 0 8px 8px 0;
+    margin: 14px 0;
+    font-size: 12.5px;
+    color: #742a2a;
+    line-height: 1.6;
+  }
+  .warn-box strong { color: var(--red); }
+
+  /* ---- SUCCESS BOX ---- */
+  .success-box {
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    border-left: 4px solid var(--green);
+    padding: 14px 18px;
+    border-radius: 0 8px 8px 0;
+    margin: 14px 0;
+    font-size: 12.5px;
+    color: #14532d;
+    line-height: 1.6;
+  }
+
+  /* ---- TABLES ---- */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14px 0;
+    font-size: 12px;
+  }
+  thead tr { background: var(--navy); color: white; }
+  thead th {
+    padding: 10px 12px;
+    text-align: left;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+  }
+  tbody tr:nth-child(even) { background: var(--light); }
+  tbody tr:nth-child(odd) { background: white; }
+  tbody tr:hover { background: #e8f0fe; }
+  td { padding: 9px 12px; color: #333; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+  td strong { color: var(--navy); }
+  .gold-row td { background: rgba(245,166,35,0.08) !important; }
+  .gold-row td strong { color: var(--gold2); }
+
+  /* ---- CHECKLIST ---- */
+  .checklist { list-style: none; margin: 10px 0; }
+  .checklist li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 13px;
+    color: #333;
+    padding: 5px 0;
+    line-height: 1.5;
+  }
+  .checklist li::before {
+    content: '✅';
+    flex-shrink: 0;
+    font-size: 13px;
+    margin-top: 1px;
+  }
+
+  /* ---- BULLET LIST ---- */
+  .blist { list-style: none; margin: 10px 0; }
+  .blist li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 13px;
+    color: #333;
+    padding: 4px 0;
+    line-height: 1.5;
+  }
+  .blist li::before {
+    content: '▶';
+    flex-shrink: 0;
+    color: var(--gold2);
+    font-size: 9px;
+    margin-top: 4px;
+  }
+
+  /* ---- TWO COL ---- */
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 14px 0; }
+  .card {
+    background: var(--light);
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 16px;
+  }
+  .card h4 {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 8px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .card p { font-size: 12px; margin: 0; }
+
+  /* ---- STEP BOX ---- */
+  .step-grid { display: flex; flex-direction: column; gap: 10px; margin: 14px 0; }
+  .step-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    background: var(--light);
+    border-radius: 10px;
+    padding: 12px 16px;
+    border: 1px solid #e2e8f0;
+  }
+  .step-num {
+    width: 30px; height: 30px;
+    background: var(--navy);
+    color: var(--gold);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700;
+    font-size: 13px;
+    flex-shrink: 0;
+  }
+  .step-content h4 { font-size: 13px; font-weight: 700; color: var(--navy); margin-bottom: 3px; }
+  .step-content p { font-size: 12px; margin: 0; color: #555; }
+
+  /* ---- CASE STUDY ---- */
+  .case-box {
+    background: var(--navy);
+    border-radius: 12px;
+    padding: 20px 22px;
+    margin: 14px 0;
+    color: white;
+  }
+  .case-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+  .case-icon {
+    width: 42px; height: 42px;
+    background: var(--gold);
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px;
+  }
+  .case-header h3 { font-size: 15px; font-weight: 700; margin: 0; }
+  .case-header span { font-size: 11px; color: rgba(255,255,255,0.5); }
+  .case-structure {
+    background: rgba(245,166,35,0.15);
+    border: 1px solid rgba(245,166,35,0.3);
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 12px;
+    color: var(--gold);
+    margin-bottom: 12px;
+    font-weight: 600;
+  }
+  .case-results { display: flex; flex-direction: column; gap: 5px; }
+  .case-result {
+    display: flex; align-items: center; gap: 8px;
+    font-size: 12px; color: rgba(255,255,255,0.8);
+  }
+  .case-result::before { content: '→'; color: var(--gold); font-weight: 700; }
+  .case-highlight {
+    background: var(--gold);
+    color: var(--navy);
+    font-weight: 700;
+    font-size: 13px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin-top: 12px;
+    text-align: center;
+  }
+
+  /* ---- INDEX PAGE ---- */
+  .index-row {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px dashed #e2e8f0;
+    font-size: 13px;
+    color: #333;
+  }
+  .index-row:last-child { border-bottom: none; }
+  .index-row .mod-tag {
+    background: var(--navy);
+    color: var(--gold);
+    font-size: 10px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 4px;
+    min-width: 68px;
+    text-align: center;
+    margin-right: 14px;
+    letter-spacing: 0.3px;
+  }
+  .index-row .title { flex: 1; font-weight: 500; }
+  .index-row .pg {
+    background: var(--gold);
+    color: var(--navy);
+    font-size: 11px;
+    font-weight: 700;
+    width: 28px; height: 28px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+  }
+
+  /* ---- LETTER PAGE ---- */
+  .letter-body {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy2) 100%);
+    border-radius: 12px;
+    padding: 30px 35px;
+    color: white;
+    margin: 10px 0;
+  }
+  .letter-body h2 { font-family:'Playfair Display',serif; font-size:22px; color:var(--gold); margin-bottom:16px; }
+  .letter-body p { color: rgba(255,255,255,0.8); font-size:13px; margin-bottom:10px; }
+  .letter-body ul { list-style:none; margin:16px 0; }
+  .letter-body ul li { color:rgba(255,255,255,0.85); font-size:13px; padding:5px 0; display:flex; gap:10px; }
+  .letter-body ul li::before { content:'✔'; color:var(--gold); flex-shrink:0; }
+
+  /* ---- RESOURCE TABLE ---- */
+  .res-section { margin-bottom: 16px; }
+  .res-section h3 {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--white);
+    background: var(--navy);
+    padding: 7px 14px;
+    border-radius: 6px;
+    margin-bottom: 6px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+
+  /* ---- BONUS CARD ---- */
+  .bonus-card {
+    border: 2px solid var(--gold);
+    border-radius: 12px;
+    padding: 20px 22px;
+    margin: 12px 0;
+    position: relative;
+    overflow: hidden;
+  }
+  .bonus-card::before {
+    content: '';
+    position: absolute;
+    top: 0; right: 0;
+    width: 100px; height: 100px;
+    background: radial-gradient(circle, rgba(245,166,35,0.12) 0%, transparent 70%);
+  }
+  .bonus-num {
+    background: var(--gold);
+    color: var(--navy);
+    font-size: 10px;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 50px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: inline-block;
+    margin-bottom: 10px;
+  }
+  .bonus-card h3 { font-size:16px; font-weight:700; color:var(--navy); margin-bottom:10px; }
+  .bonus-card p { font-size:12.5px; }
+
+  /* ---- CTA FINAL ---- */
+  .cta-box {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy2) 100%);
+    border-radius: 14px;
+    padding: 30px 35px;
+    text-align: center;
+    color: white;
+    margin: 16px 0;
+    border: 1px solid rgba(245,166,35,0.3);
+  }
+  .cta-box h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+  .cta-box p { color: rgba(255,255,255,0.75); font-size:13px; margin-bottom:8px; }
+  .cta-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--navy);
+    font-weight: 700;
+    font-size: 15px;
+    padding: 14px 36px;
+    border-radius: 50px;
+    text-decoration: none;
+    margin-top: 18px;
+    letter-spacing: 0.3px;
+  }
+  .cta-email {
+    margin-top: 16px;
+    font-size: 14px;
+    color: var(--gold);
+    font-weight: 600;
+  }
+  .cta-meta {
+    margin-top: 8px;
+    font-size: 11px;
+    color: rgba(255,255,255,0.4);
+    letter-spacing: 0.5px;
+  }
+
+  /* ---- DIVIDER ---- */
+  .divider {
+    height: 3px;
+    background: linear-gradient(90deg, var(--gold), var(--blue));
+    border-radius: 2px;
+    margin: 20px 0;
+  }
+
+  /* ---- PRINT ---- */
+  @media print {
+    body { background: white; padding: 0; }
+    .page { box-shadow: none; page-break-after: always; }
+    .cta-float { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- CTA FLOTANTE -->
+<a href="https://pay.hotmart.com/G105528540G?off=o3um5hwo&checkoutMode=10" class="cta-float" target="_blank">🚀 Comprar Guía + Asesoría $15 →</a>
+
+<!-- ==================== PORTADA ==================== -->
+<div class="page cover">
+  <div class="cover-bg"></div>
+  <div class="cover-grid"></div>
+  <div class="cover-accent"></div>
+  <div class="cover-body">
+    <div class="cover-badge">📘 Edición Premium 2026</div>
+    <div class="cover-eyebrow">Lleva tu Negocio a USA</div>
+    <h1 class="cover-title">La Guía<br>Definitiva<br>para Tener tu<br><span>Empresa en USA</span></h1>
+    <p class="cover-subtitle">Factura en dólares desde tu país — sin vivir allá</p>
+    <p class="cover-tagline">Aprende a crear tu LLC o C-Corp, abrir cuentas bancarias en USA, activar Stripe y cobrar en dólares internacionalmente — 100% legal, sin ser ciudadano.</p>
+    <div class="cover-checks">
+      <div class="cover-check"><span>✓</span> Sin vivir en USA</div>
+      <div class="cover-check"><span>✓</span> Sin ser ciudadano</div>
+      <div class="cover-check"><span>✓</span> 100% Legal</div>
+      <div class="cover-check"><span>✓</span> Proceso paso a paso</div>
+    </div>
+    <div class="cover-stats">
+      <div class="cover-stat"><div class="num">+800</div><div class="lbl">Empresarios asesorados</div></div>
+      <div class="cover-stat"><div class="num">+15</div><div class="lbl">Países</div></div>
+      <div class="cover-stat"><div class="num">+5 años</div><div class="lbl">Experiencia</div></div>
+      <div class="cover-stat"><div class="num">100%</div><div class="lbl">Legal</div></div>
+    </div>
+  </div>
+  <div class="cover-footer">
+    <div class="brand-name">Lleva tu Negocio a <span>USA</span></div>
+    <div class="email">llevatunegocioausa@gmail.com · usa-llc-path.lovable.app</div>
+  </div>
+</div>
+
+<!-- ==================== ÍNDICE ==================== -->
+<div class="page">
+  <div class="page-header">
+    <span class="brand">Lleva tu Negocio a USA</span>
+    <span>llevatunegocioausa@gmail.com</span>
+  </div>
+  <div class="page-content">
+    <div class="section-tag">Contenido de la guía</div>
+    <h1 class="page-title">Índice de Contenidos</h1>
+    <p class="page-subtitle">Navega por los 12 módulos que transformarán tu negocio</p>
+    <div class="index-row"><div class="mod-tag">Intro</div><div class="title">Carta al Emprendedor Latino</div><div class="pg">3</div></div>
+    <div class="index-row"><div class="mod-tag">Módulo 01</div><div class="title">¿Qué es tener una empresa en USA?</div><div class="pg">4</div></div>
+    <div class="index-row"><div class="mod-tag">Módulo 02</div><div class="title">LLC vs C-Corp — Elige tu estructura</div><div class="pg">6</div></div>
+    <div class="index-row"><div class="mod-tag">Módulo 03</div><div class="title">El mejor estado para registrar tu empresa</div><div class="pg">9</div></div>
+    <div class="index-row"><div class="mod-tag">Módulo 04</div><div class="title">Sistema de impuestos en USA</div><div class="pg">12</div></div>
+    <div class="index-row"><div class="mod-tag">Módulo 05</div><div class="title">Cómo cobrar en dólares</div><div class="pg">15</div></div>
+    <div class="index-row"><div class="mod-tag">Módulo 06</div><div class="title">Bancos y Fintechs para no residentes</div><div class="pg">18</div></div>
+    <div class="index-row"><div class="mod-tag">Módulo 07</div><div class="title">Zelle — Qué es y cómo conseguirlo</div><div class="pg">21</div></div>
+    <div class="index-row"><div class="mod-tag">Módulo 08</div><div class="title">Crédito empresarial en USA</div><div class="pg">23</div></div>
+    <div class="index-row"><div class="mod-tag">Módulo 09</div><div class="title">Cómo vender internacionalmente</div><div class="pg">26</div></div>
+    <div class="index-row"><div class="mod-tag">Módulo 10</div><div class="title">Estrategias legales para optimizar impuestos</div><div class="pg">29</div></div>
+    <div class="index-row"><div class="mod-tag">Módulo 11</div><div class="title">6 Casos prácticos reales</div><div class="pg">32</div></div>
+    <div class="index-row"><div class="mod-tag">Módulo 12</div><div class="title">Recursos y herramientas recomendadas</div><div class="pg">38</div></div>
+    <div class="index-row"><div class="mod-tag">Bonos</div><div class="title">Asesoría 1:1 gratuita + Bonos exclusivos</div><div class="pg">41</div></div>
+    <div class="index-row"><div class="mod-tag">Cierre</div><div class="title">CTA Final + Próximos pasos</div><div class="pg">43</div></div>
+    <div style="margin-top:24px; background:var(--navy); border-radius:12px; padding:18px 22px; display:grid; grid-template-columns:repeat(4,1fr); gap:1px; overflow:hidden;">
+      <div style="background:rgba(255,255,255,0.05); padding:14px; text-align:center;">
+        <div style="font-family:'Playfair Display',serif; font-size:24px; color:var(--gold); font-weight:700;">+800</div>
+        <div style="font-size:10px; color:rgba(255,255,255,0.5); margin-top:4px; text-transform:uppercase; letter-spacing:0.5px;">Empresarios</div>
+      </div>
+      <div style="background:rgba(255,255,255,0.05); padding:14px; text-align:center;">
+        <div style="font-family:'Playfair Display',serif; font-size:24px; color:var(--gold); font-weight:700;">+15</div>
+        <div style="font-size:10px; color:rgba(255,255,255,0.5); margin-top:4px; text-transform:uppercase; letter-spacing:0.5px;">Países</div>
+      </div>
+      <div style="background:rgba(255,255,255,0.05); padding:14px; text-align:center;">
+        <div style="font-family:'Playfair Display',serif; font-size:24px; color:var(--gold); font-weight:700;">+5 años</div>
+        <div style="font-size:10px; color:rgba(255,255,255,0.5); margin-top:4px; text-transform:uppercase; letter-spacing:0.5px;">Creando LLCs</div>
+      </div>
+      <div style="background:rgba(255,255,255,0.05); padding:14px; text-align:center;">
+        <div style="font-family:'Playfair Display',serif; font-size:24px; color:var(--gold); font-weight:700;">100%</div>
+        <div style="font-size:10px; color:rgba(255,255,255,0.5); margin-top:4px; text-transform:uppercase; letter-spacing:0.5px;">Legal</div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer">
+    <span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span>
+    <span>© 2026 — Todos los derechos reservados</span>
+    <div class="pnum">1</div>
+  </div>
+</div>
+
+<!-- ==================== CARTA ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">Introducción</div>
+    <h1 class="page-title">Carta al Emprendedor Latino</h1>
+    <div class="divider"></div>
+    <div class="letter-body">
+      <h2>"Si estás leyendo esto, tienes un negocio que merece más."</h2>
+      <p>Tienes clientes, ofreces algo valioso y trabajas con dedicación. Pero el sistema financiero de tu país te frena. Stripe te rechaza. Los clientes en USA no pueden pagarte. Tu banco retiene o devalúa tus ingresos.</p>
+      <p>La buena noticia: existe una salida — y miles de emprendedores latinos ya la están usando.</p>
+      <p><strong style="color:var(--gold)">Tener una LLC o C-Corp en USA no es para los grandes.</strong> Es para cualquier emprendedor latino que quiera jugar en las ligas mayores desde su propio país.</p>
+      <h2 style="font-size:17px; margin-top:20px;">Lo que vas a aprender en esta guía</h2>
+      <ul>
+        <li>Qué es una LLC y una C-Corp — y cuál te conviene según tu negocio.</li>
+        <li>Cómo funciona el sistema tributario americano para no residentes.</li>
+        <li>Cómo cobrar en dólares con Stripe, PayPal, Wise y Mercury.</li>
+        <li>Cómo abrir tu cuenta bancaria en USA sin viajar ni ser ciudadano.</li>
+        <li>Cómo construir crédito empresarial en USA desde cero.</li>
+        <li>6 casos reales de emprendedores latinos que ya lo lograron.</li>
+      </ul>
+    </div>
+    <div class="tip-box">
+      <strong>📚 Esta guía te educa — no te vende.</strong><br>
+      Al terminar tendrás claridad total. Y tendrás acceso a una <strong>asesoría gratuita 1:1</strong> con nuestros especialistas para dar el siguiente paso con seguridad.
+    </div>
+    <div style="margin-top:16px; padding:14px 18px; background:var(--light); border-radius:8px; text-align:center;">
+      <div style="font-size:11px; color:var(--gray); text-transform:uppercase; letter-spacing:1px;">Contáctanos</div>
+      <div style="font-size:16px; font-weight:700; color:var(--navy); margin-top:4px;">llevatunegocioausa@gmail.com</div>
+      <div style="font-size:11px; color:var(--gray); margin-top:4px;">Sin costo adicional · Respuesta en 24 hrs · +800 empresarios asesorados</div>
+    </div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">2</div></div>
+</div>
+
+<!-- ==================== MÓDULO 01 ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="mod-badge">01</div>
+    <div class="section-tag">Módulo 01</div>
+    <h1 class="page-title">¿Qué es Tener una Empresa en USA?</h1>
+    <p class="page-subtitle">La verdad que nadie te cuenta sobre operar desde Latinoamérica</p>
+    <div class="quote-box">"Pensé que era solo para americanos. Hoy tengo mi LLC, Stripe activo y cobro en dólares desde Medellín." <div class="author">— Juan C., Colombia</div></div>
+    <h2 class="sec-title">¿Qué significa tener una empresa en USA?</h2>
+    <p>Una empresa en USA es una entidad legal registrada bajo las leyes de uno de los 50 estados americanos. Tiene personalidad jurídica propia: puede firmar contratos, abrir cuentas bancarias, emitir facturas y recibir pagos internacionales de cualquier país del mundo.</p>
+    <table>
+      <thead><tr><th>Beneficio</th><th>Lo que cambia en tu negocio</th></tr></thead>
+      <tbody>
+        <tr><td><strong>💵 Cobras en USD</strong></td><td>La moneda más fuerte del mundo protege tu patrimonio de la devaluación</td></tr>
+        <tr><td><strong>💳 Stripe y PayPal activos</strong></td><td>Acepta tarjetas de crédito de clientes en cualquier país del mundo</td></tr>
+        <tr><td><strong>🏦 Cuenta bancaria USA</strong></td><td>Mercury, Chase, Bank of America — sin salir de tu país</td></tr>
+        <tr><td><strong>🌎 Clientes globales</strong></td><td>USA, Europa, Canadá — estructura legítima y profesional</td></tr>
+        <tr><td><strong>⚖️ Protección legal</strong></td><td>Tu responsabilidad personal queda separada de la empresarial</td></tr>
+        <tr><td><strong>📈 Crédito empresarial</strong></td><td>Líneas de crédito, tarjetas y financiamiento en dólares</td></tr>
+      </tbody>
+    </table>
+    <h2 class="sec-title">Rompiendo los 4 Mitos más Comunes</h2>
+    <div class="two-col">
+      <div class="card"><h4>❌ Mito 1</h4><p><strong>«Necesito vivir en USA»</strong><br><br>✅ <strong>Realidad:</strong> Puedes registrar y operar tu empresa 100% desde Latinoamérica. Miles lo hacen hoy.</p></div>
+      <div class="card"><h4>❌ Mito 2</h4><p><strong>«Necesito ser ciudadano»</strong><br><br>✅ <strong>Realidad:</strong> Cualquier persona en el mundo puede ser dueño de una LLC o C-Corp en USA.</p></div>
+      <div class="card"><h4>❌ Mito 3</h4><p><strong>«Voy a pagar impuestos dobles»</strong><br><br>✅ <strong>Realidad:</strong> Con la estructura correcta (LLC no taxada), puedes evitar la doble tributación legalmente.</p></div>
+      <div class="card"><h4>❌ Mito 4</h4><p><strong>«Es caro y complicado»</strong><br><br>✅ <strong>Realidad:</strong> Crear una LLC puede costar entre $100 y $500. El proceso se completa en días.</p></div>
+    </div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">3</div></div>
+</div>
+
+<!-- ==================== MÓDULO 02 ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="mod-badge">02</div>
+    <div class="section-tag">Módulo 02</div>
+    <h1 class="page-title">LLC vs C-Corp</h1>
+    <p class="page-subtitle">Elige la estructura correcta — el error aquí cuesta miles de dólares</p>
+    <div class="quote-box">"Elegí mal al inicio y perdí $3,000 reestructurando. Con esta guía lo hubieras hecho bien desde el día 1." <div class="author">— Andrés M., México</div></div>
+    <h2 class="sec-title">¿Qué es una LLC?</h2>
+    <p>La LLC (Limited Liability Company) es la estructura más popular entre emprendedores latinoamericanos. Combina protección legal con flexibilidad fiscal y es la opción #1 para no residentes que quieren operar en USA.</p>
+    <table>
+      <thead><tr><th>Tipo de LLC</th><th>Descripción</th><th>Impuesto USA</th></tr></thead>
+      <tbody>
+        <tr class="gold-row"><td><strong>LLC No Taxada ⭐</strong></td><td>Dueño extranjero · servicios prestados fuera de USA · sin empleados en USA</td><td><strong>0% federal si cumple condiciones</strong></td></tr>
+        <tr><td>LLC Taxada</td><td>Dueño residente/ciudadano · con operaciones o empleados físicos en USA</td><td>Pass-through taxation</td></tr>
+      </tbody>
+    </table>
+    <div class="tip-box"><strong>🔑 CLAVE:</strong> Como emprendedor latino sin residencia en USA, la <strong>LLC No Taxada</strong> es tu mejor opción si prestas servicios desde tu país y presentas los formularios informativos anuales al IRS (Form 5472 + 1120).</div>
+    <h2 class="sec-title">¿Qué es una C-Corp?</h2>
+    <p>La C-Corporation es la estructura preferida por startups de alto crecimiento. Es la única opción aceptada por los fondos de venture capital americanos y la ideal para levantar capital o emitir acciones.</p>
+    <ul class="blist">
+      <li>Puede emitir múltiples clases de acciones para inversores</li>
+      <li>Ideal para recibir inversión de VCs, angels y fondos de capital riesgo</li>
+      <li>Más requisitos formales: directorio, actas, reportes anuales</li>
+      <li>Delaware es el estado estándar — más del 60% de Fortune 500 está allí</li>
+    </ul>
+    <h2 class="sec-title">Tabla Comparativa: LLC vs C-Corp</h2>
+    <table>
+      <thead><tr><th>Característica</th><th>LLC</th><th>C-Corp</th></tr></thead>
+      <tbody>
+        <tr><td>Facilidad de creación</td><td>⭐⭐⭐⭐⭐ Muy fácil</td><td>⭐⭐⭐ Moderada</td></tr>
+        <tr><td>Costo de mantenimiento</td><td>Bajo ($60–200/año)</td><td>Alto ($300–1000+)</td></tr>
+        <tr><td>Impuestos no residente</td><td>✅ 0% federal (si aplica)</td><td>❌ 21% + doble trib.</td></tr>
+        <tr><td>Levantamiento de capital</td><td>Limitado</td><td>✅ Ideal para VCs</td></tr>
+        <tr><td>Emisión de acciones</td><td>No</td><td>✅ Múltiples clases</td></tr>
+        <tr><td>Flexibilidad fiscal</td><td>✅ Alta</td><td>Limitada</td></tr>
+        <tr><td>Estado recomendado</td><td>Wyoming / Delaware</td><td>Delaware</td></tr>
+        <tr class="gold-row"><td><strong>¿Para quién?</strong></td><td><strong>Freelancers · agencias · e-commerce · Amazon</strong></td><td><strong>Startups tech · levantamiento de capital</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">4</div></div>
+</div>
+
+<!-- ==================== MÓDULO 02 pág 2 ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">Módulo 02 — Continuación</div>
+    <h1 class="page-title">Guía Rápida por Tipo de Negocio</h1>
+    <p class="page-subtitle">Encuentra tu estructura ideal según tu perfil</p>
+    <table>
+      <thead><tr><th>Tu perfil</th><th>Estructura recomendada</th><th>Estado</th></tr></thead>
+      <tbody>
+        <tr><td>Freelancer / consultor</td><td>LLC No Taxada</td><td>Wyoming</td></tr>
+        <tr><td>Agencia digital</td><td>LLC No Taxada</td><td>Wyoming / Delaware</td></tr>
+        <tr><td>Amazon FBA seller</td><td>LLC No Taxada</td><td>Wyoming / Delaware</td></tr>
+        <tr><td>E-commerce propio</td><td>LLC No Taxada</td><td>Wyoming</td></tr>
+        <tr class="gold-row"><td><strong>Startup buscando inversión</strong></td><td><strong>C-Corp</strong></td><td><strong>Delaware</strong></td></tr>
+        <tr><td>Real Estate investor</td><td>LLC (una por propiedad)</td><td>Estado de la propiedad</td></tr>
+        <tr><td>Creador de infoproductos</td><td>LLC No Taxada</td><td>Wyoming</td></tr>
+      </tbody>
+    </table>
+    <div class="warn-box"><strong>⚠️ ERROR COMÚN:</strong> Registrar una LLC sin saber si es taxada o no taxada. Este error puede resultar en multas del IRS de hasta <strong>$25,000 USD</strong>. Nuestra asesoría 1:1 gratuita te ayuda a evitarlo desde el inicio.</div>
+    <div class="divider"></div>
+    <h2 class="sec-title">¿Cómo elegir entre LLC y C-Corp?</h2>
+    <div class="step-grid">
+      <div class="step-item"><div class="step-num">1</div><div class="step-content"><h4>Define tu objetivo principal</h4><p>¿Quieres cobrar en dólares como freelancer/agencia? → LLC. ¿Buscas inversión VC? → C-Corp.</p></div></div>
+      <div class="step-item"><div class="step-num">2</div><div class="step-content"><h4>Evalúa tu residencia fiscal</h4><p>Si no vives en USA y no tienes empleados allá, la LLC No Taxada te permite pagar 0% federal.</p></div></div>
+      <div class="step-item"><div class="step-num">3</div><div class="step-content"><h4>Considera el costo de mantenimiento</h4><p>Una LLC en Wyoming cuesta desde $60/año de renovación. Una C-Corp en Delaware: $300+ en franchise tax.</p></div></div>
+      <div class="step-item"><div class="step-num">4</div><div class="step-content"><h4>Consulta con un especialista</h4><p>Usa tu asesoría 1:1 gratuita incluida con esta guía para confirmar la estructura ideal para tu caso.</p></div></div>
+    </div>
+    <div class="success-box">✅ <strong>Conclusión:</strong> Para el 90% de los emprendedores latinos, la respuesta es <strong>LLC No Taxada en Wyoming</strong>. Simple, económica, privada y con 0% de impuestos federales cuando se aplica correctamente.</div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">5</div></div>
+</div>
+
+<!-- ==================== MÓDULO 03 ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="mod-badge">03</div>
+    <div class="section-tag">Módulo 03</div>
+    <h1 class="page-title">Estados para Registrar tu Empresa</h1>
+    <p class="page-subtitle">Elegir mal el estado puede costarte tiempo y dinero — aquí la guía definitiva</p>
+    <p>En USA las empresas se registran a nivel estatal. Cada estado tiene sus propias leyes, costos y ventajas. Para no residentes, la elección es estratégica.</p>
+    <h2 class="sec-title">Estados Anónimos vs Estados Públicos</h2>
+    <div class="two-col">
+      <div class="card" style="border-color:var(--green); border-width:2px;">
+        <h4>🔒 Estados Anónimos</h4>
+        <p>Wyoming · Delaware · Nevada · New Mexico<br><br>No publican el nombre del dueño. Tu identidad está <strong>protegida</strong>.</p>
+      </div>
+      <div class="card" style="border-color:#fed7d7; border-width:2px;">
+        <h4>📢 Estados Públicos</h4>
+        <p>California · Florida · Texas · Nueva York<br><br>El nombre del dueño es visible en registros públicos.</p>
+      </div>
+    </div>
+    <h2 class="sec-title">Comparativa Definitiva de Estados</h2>
+    <table>
+      <thead><tr><th>Estado</th><th>Costo inicial</th><th>Privacidad</th><th>Imp. estatal</th><th>Mejor para</th></tr></thead>
+      <tbody>
+        <tr class="gold-row"><td><strong>⭐ Wyoming</strong></td><td><strong>$100–150</strong></td><td>⭐⭐⭐⭐⭐</td><td><strong>Ninguno</strong></td><td><strong>LLC no residentes</strong></td></tr>
+        <tr><td>Delaware</td><td>$90–200</td><td>⭐⭐⭐⭐</td><td>No (sin ops)</td><td>C-Corps · startups</td></tr>
+        <tr><td>Florida</td><td>$125</td><td>⭐⭐⭐</td><td>No renta</td><td>Comercio hispano · real estate</td></tr>
+        <tr><td>Texas</td><td>~$300</td><td>⭐⭐⭐</td><td>No renta</td><td>Manufactura · logística · tech</td></tr>
+        <tr><td>Nevada</td><td>$75–500</td><td>⭐⭐⭐⭐</td><td>No renta</td><td>Altos ingresos · protección activos</td></tr>
+      </tbody>
+    </table>
+    <div class="tip-box">
+      <strong>🏔️ Wyoming — El Favorito #1:</strong> Máxima privacidad, costo más bajo y sin impuestos estatales.<br>
+      • Sin impuesto estatal sobre ingresos — $0<br>
+      • No publica el nombre del dueño. Privacidad total<br>
+      • Renovación anual: solo $60 USD<br>
+      • Ideal para: freelancers, agencias, Amazon sellers, e-commerce, infoproductos
+    </div>
+    <div class="tip-box" style="background:#f0fdf4; border-color:#bbf7d0; border-left-color:var(--blue);">
+      <strong>🏛️ Delaware — La Capital Corporativa:</strong> Hogar del 60% de las empresas Fortune 500.<br>
+      • Marco legal más avanzado y predecible del país<br>
+      • Corte de Cancillería especializada en disputas empresariales<br>
+      • $300 Franchise Tax anual para corps. LLCs sin operaciones: sin impuesto<br>
+      • Ideal para: startups tech, C-Corps, levantamiento de capital VC
+    </div>
+    <div class="success-box">✅ <strong>Recomendación:</strong> Emprendedor latino sin residencia en USA → empieza con <strong>Wyoming</strong>. Si buscas inversión → Delaware con C-Corp.</div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">6</div></div>
+</div>
+
+<!-- ==================== MÓDULO 04 ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="mod-badge">04</div>
+    <div class="section-tag">Módulo 04</div>
+    <h1 class="page-title">Sistema de Impuestos en USA</h1>
+    <p class="page-subtitle">Entiende las reglas para jugarlas a tu favor — 100% legal</p>
+    <div class="quote-box">"El miedo a los impuestos me paralizó 2 años. Cuando entendí que como extranjero podía pagar 0% legalmente, cambié todo." <div class="author">— Sofia R., Argentina</div></div>
+    <h2 class="sec-title">Niveles del Sistema Fiscal Americano</h2>
+    <div class="two-col">
+      <div class="card"><h4>🏛️ Nivel Federal</h4><p>Administrado por el IRS. Aplica a todo USA. Es el nivel que más importa para no residentes.</p></div>
+      <div class="card"><h4>🗺️ Nivel Estatal</h4><p>Wyoming, Texas y Florida <strong>no tienen impuesto estatal</strong> sobre ingresos. Ventaja clave para no residentes.</p></div>
+    </div>
+    <h2 class="sec-title">Números de Identificación Fiscal</h2>
+    <table>
+      <thead><tr><th>Identificador</th><th>¿Qué es?</th><th>¿Lo necesitas?</th></tr></thead>
+      <tbody>
+        <tr class="gold-row"><td><strong>EIN</strong></td><td>Número fiscal de la empresa. El "NIT" americano. Gratis en irs.gov.</td><td><strong>✅ Obligatorio</strong></td></tr>
+        <tr><td>ITIN</td><td>Número para personas naturales no residentes.</td><td>⚡ En algunos casos</td></tr>
+        <tr><td>SSN</td><td>Solo para ciudadanos y residentes legales americanos.</td><td>❌ No lo necesitas</td></tr>
+      </tbody>
+    </table>
+    <h2 class="sec-title">Tipos de Impuestos que Debes Conocer</h2>
+    <table>
+      <thead><tr><th>Impuesto</th><th>¿Qué es?</th><th>LLC no residente</th></tr></thead>
+      <tbody>
+        <tr class="gold-row"><td><strong>Income Tax</strong></td><td>Impuesto sobre ingresos. Federal: 21% corps.</td><td><strong>✅ 0% si LLC no taxada</strong></td></tr>
+        <tr><td>Sales Tax</td><td>Tipo IVA. Venta bienes físicos. 0%–10%+ por estado.</td><td>⚡ Depende de operaciones</td></tr>
+        <tr><td>Franchise Tax</td><td>Cargo estatal por estar registrado.</td><td>Wyoming $0 | Delaware $300</td></tr>
+        <tr><td>Withholding Tax</td><td>Retención 30% sobre pagos a extranjeros.</td><td>⚡ Según país y tratado</td></tr>
+      </tbody>
+    </table>
+    <div class="warn-box"><strong>⚠️ ATENCIÓN — Formularios Informativos Anuales:</strong><br>Aunque tu LLC no pague impuestos en USA, debes presentar formularios informativos anuales. No hacerlo = multas de hasta <strong>$25,000 USD</strong> por el IRS.</div>
+    <table>
+      <thead><tr><th>Formulario</th><th>¿Para quién?</th><th>Fecha límite</th><th>Multa</th></tr></thead>
+      <tbody>
+        <tr class="gold-row"><td><strong>Form 5472 + 1120</strong></td><td>LLC single-member extranjero no residente</td><td>15 de abril</td><td><strong>$25,000</strong></td></tr>
+        <tr><td>Form 1065</td><td>LLC con múltiples socios (partnership)</td><td>15 de marzo</td><td>$220/mes/socio</td></tr>
+        <tr><td>Form 1120-F</td><td>C-Corps extranjeras con operaciones en USA</td><td>15 de junio</td><td>Variable</td></tr>
+      </tbody>
+    </table>
+    <div class="tip-box">💡 <strong>TIP:</strong> Contrata un CPA americano especializado en no residentes. Costo: $200–$500/año. Mucho menos que la multa de $25,000.</div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">7</div></div>
+</div>
+
+<!-- ==================== MÓDULO 05 ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="mod-badge">05</div>
+    <div class="section-tag">Módulo 05</div>
+    <h1 class="page-title">Cómo Cobrar en Dólares</h1>
+    <p class="page-subtitle">Las pasarelas y herramientas que transformarán tu negocio</p>
+    <p>Con tu LLC activa y tu EIN, el sistema financiero americano se abre ante ti. Estas son las herramientas para recibir pagos en dólares como un profesional.</p>
+    <h2 class="sec-title">Pasarelas de Pago y Billeteras Digitales</h2>
+    <table>
+      <thead><tr><th>Plataforma</th><th>Mejor para</th><th>Comisión</th><th>No residente</th></tr></thead>
+      <tbody>
+        <tr class="gold-row"><td><strong>⭐ Stripe</strong></td><td>E-commerce · SaaS · cursos · suscripciones</td><td>2.9%+$0.30</td><td>✅ Sí</td></tr>
+        <tr><td>PayPal Business</td><td>Facturas · pagos internacionales · marketplaces</td><td>3.49%+</td><td>✅ Sí</td></tr>
+        <tr><td>Wise</td><td>Recibir y convertir divisas a tasa real</td><td>0.4–1.5%</td><td>✅ Sí</td></tr>
+        <tr class="gold-row"><td><strong>Mercury ⭐</strong></td><td>Cuenta bancaria digital · startups · e-commerce</td><td>$0</td><td>✅ Sí</td></tr>
+        <tr><td>Relay</td><td>Multi-cuenta · agencias · organización financiera</td><td>$0</td><td>✅ Sí</td></tr>
+        <tr><td>Payoneer</td><td>Amazon · Upwork · Fiverr · marketplaces</td><td>1–3%</td><td>✅ Sí</td></tr>
+      </tbody>
+    </table>
+    <div class="tip-box"><strong>💳 Stripe es la razón #1</strong> por la que los emprendedores latinos crean su LLC.<br>
+    • Acepta tarjetas de crédito de 195+ países<br>
+    • Se integra con Shopify, WordPress, Kajabi, ThriveCart, Hotmart y más<br>
+    • Con tu LLC + EIN + cuenta Mercury: <strong>Stripe activado en 48 horas</strong></div>
+    <h2 class="sec-title">ACH vs Wire Transfer — ¿Cuándo usar cada uno?</h2>
+    <table>
+      <thead><tr><th>Característica</th><th>ACH</th><th>Wire Transfer</th></tr></thead>
+      <tbody>
+        <tr><td>Velocidad</td><td>1–3 días hábiles</td><td>Mismo día / 24 hrs</td></tr>
+        <tr><td>Costo</td><td>Gratis o muy bajo</td><td>$15–$50 por envío</td></tr>
+        <tr><td>Internacional</td><td>Solo dentro de USA</td><td>Todo el mundo (SWIFT)</td></tr>
+        <tr><td>Uso típico</td><td>Pagos recurrentes · nómina</td><td>Pagos internacionales grandes</td></tr>
+      </tbody>
+    </table>
+    <div class="success-box">
+      ✅ <strong>Stack Recomendado:</strong><br>
+      <strong>Mercury</strong> (cuenta bancaria) + <strong>Stripe</strong> (cobro con tarjeta) + <strong>Wise</strong> (conversión de divisas)<br>
+      = Sistema perfecto para facturar en dólares desde cualquier país.
+    </div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">8</div></div>
+</div>
+
+<!-- ==================== MÓDULO 06 ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="mod-badge">06</div>
+    <div class="section-tag">Módulo 06</div>
+    <h1 class="page-title">Bancos y Fintechs para No Residentes</h1>
+    <p class="page-subtitle">Dónde abrir tu cuenta sin pisar suelo americano</p>
+    <h2 class="sec-title">Bancos Tradicionales vs Fintechs</h2>
+    <table>
+      <thead><tr><th>Banco / Fintech</th><th>Tipo</th><th>Sin viajar</th><th>Zelle</th><th>Extranjeros</th><th>Comisión</th></tr></thead>
+      <tbody>
+        <tr><td>Chase</td><td>Banco</td><td>❌ Requiere viaje</td><td>✅</td><td>✅</td><td>$15/mes*</td></tr>
+        <tr><td>Bank of America</td><td>Banco</td><td>❌ Requiere viaje</td><td>✅</td><td>✅</td><td>$16/mes*</td></tr>
+        <tr><td>Wells Fargo</td><td>Banco</td><td>❌ Requiere viaje</td><td>✅</td><td>✅</td><td>$14/mes*</td></tr>
+        <tr class="gold-row"><td><strong>Mercury ⭐</strong></td><td>Fintech</td><td><strong>✅ 100% online</strong></td><td>✅</td><td>✅</td><td><strong>$0</strong></td></tr>
+        <tr><td>Relay</td><td>Fintech</td><td>✅ 100% online</td><td>❌</td><td>✅</td><td>$0</td></tr>
+        <tr><td>Wise</td><td>Fintech</td><td>✅ 100% online</td><td>❌</td><td>✅</td><td>$0**</td></tr>
+        <tr><td>Payoneer</td><td>Fintech</td><td>✅ 100% online</td><td>❌</td><td>✅</td><td>$29.95/año***</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:11px; color:var(--gray);">*Exenta con saldo mínimo &nbsp;**Cobra al convertir &nbsp;***Solo cuenta inactiva</p>
+    <div class="tip-box">
+      <strong>🏦 Mercury — Por qué es el favorito para LLC de no residentes:</strong><br>
+      • Diseñado para founders y startups extranjeros<br>
+      • Apertura 100% online — sin visita física, sin viajar<br>
+      • Sin comisiones mensuales<br>
+      • Tiene Zelle integrado<br>
+      • Tarjeta de débito Visa incluida<br>
+      • Requisitos: EIN + documentos LLC + pasaporte escaneado<br>
+      • Sitio oficial: <strong>mercury.com</strong>
+    </div>
+    <div class="warn-box"><strong>⚠️ ERROR COMÚN:</strong> Intentar abrir cuenta bancaria antes de tener el EIN. Sin EIN, ningún banco americano puede abrir tu cuenta empresarial.<br><br><strong>Orden correcto: LLC → EIN → Cuenta bancaria</strong></div>
+    <h2 class="sec-title">Proceso para abrir tu cuenta en Mercury</h2>
+    <div class="step-grid">
+      <div class="step-item"><div class="step-num">1</div><div class="step-content"><h4>Crea tu LLC</h4><p>Obtén los Articles of Organization y el Operating Agreement de tu LLC.</p></div></div>
+      <div class="step-item"><div class="step-num">2</div><div class="step-content"><h4>Obtén tu EIN</h4><p>Solicítalo gratis en irs.gov por fax o teléfono. Tiempo: 1–4 semanas.</p></div></div>
+      <div class="step-item"><div class="step-num">3</div><div class="step-content"><h4>Aplica en Mercury</h4><p>Ve a mercury.com, llena el formulario online con tus documentos.</p></div></div>
+      <div class="step-item"><div class="step-num">4</div><div class="step-content"><h4>Verificación (3–7 días)</h4><p>Mercury revisa tu información. Aprobación en promedio 5 días hábiles.</p></div></div>
+    </div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">9</div></div>
+</div>
+
+<!-- ==================== MÓDULO 07 ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="mod-badge">07</div>
+    <div class="section-tag">Módulo 07</div>
+    <h1 class="page-title">Zelle — Qué es y Cómo Conseguirlo</h1>
+    <p class="page-subtitle">El sistema de pago instantáneo que tus clientes americanos ya usan</p>
+    <p>Zelle es una plataforma de pagos instantáneos integrada directamente en las apps de los principales bancos de USA. Transfiere dinero de cuenta a cuenta en <strong>segundos, sin comisiones</strong>.</p>
+    <h2 class="sec-title">¿Por qué tus clientes americanos prefieren Zelle?</h2>
+    <div class="two-col">
+      <div class="card"><h4>⚡ Instantáneo</h4><p>El dinero llega en segundos, sin esperas de días como con transferencias bancarias tradicionales.</p></div>
+      <div class="card"><h4>💰 Sin comisiones</h4><p>Tanto quien envía como quien recibe pagan $0. Nada de porcentajes ni tarifas fijas.</p></div>
+      <div class="card"><h4>📱 Ya lo tienen</h4><p>Más del 60% de los americanos ya tienen Zelle en su app bancaria. No necesitan descargar nada.</p></div>
+      <div class="card"><h4>🔒 Seguro y confiable</h4><p>Integrado directamente con los bancos más grandes de USA: Chase, BofA, Wells Fargo.</p></div>
+    </div>
+    <h2 class="sec-title">Checklist: 5 Pasos para Obtener Zelle con tu LLC</h2>
+    <div class="step-grid">
+      <div class="step-item"><div class="step-num">1</div><div class="step-content"><h4>Crea tu LLC</h4><p>Wyoming o Delaware recomendado para no residentes.</p></div></div>
+      <div class="step-item"><div class="step-num">2</div><div class="step-content"><h4>Obtén tu EIN</h4><p>Con el IRS — gratis, por fax o teléfono. Tarda 1–4 semanas.</p></div></div>
+      <div class="step-item"><div class="step-num">3</div><div class="step-content"><h4>Abre tu cuenta en Mercury</h4><p>100% online desde tu país. Sin visitar USA.</p></div></div>
+      <div class="step-item"><div class="step-num">4</div><div class="step-content"><h4>Vincula Zelle en Mercury</h4><p>Descarga la app y vincula Zelle con tu email o número de teléfono.</p></div></div>
+      <div class="step-item"><div class="step-num">5</div><div class="step-content"><h4>¡Listo para recibir!</h4><p>Envía y recibe pagos instantáneos sin comisión desde clientes americanos.</p></div></div>
+    </div>
+    <h2 class="sec-title">Bancos con Zelle para No Residentes</h2>
+    <table>
+      <thead><tr><th>Banco</th><th>Zelle</th><th>Límite/día</th><th>Apertura sin viajar</th></tr></thead>
+      <tbody>
+        <tr><td>Chase</td><td>✅</td><td>$5,000/día</td><td>❌ Presencial</td></tr>
+        <tr><td>Bank of America</td><td>✅</td><td>$3,500/día</td><td>❌ Presencial</td></tr>
+        <tr><td>Wells Fargo</td><td>✅</td><td>$3,500/día</td><td>❌ Presencial</td></tr>
+        <tr class="gold-row"><td><strong>Mercury ⭐</strong></td><td><strong>✅</strong></td><td><strong>Variable</strong></td><td><strong>✅ 100% online</strong></td></tr>
+      </tbody>
+    </table>
+    <div class="tip-box">💡 <strong>DATO CLAVE:</strong> Zelle solo funciona entre cuentas bancarias en USA. Para recibirlo, quien te paga también debe tener cuenta en USA. Es ideal para clientes americanos que ya usan Chase, BofA o Wells Fargo.</div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">10</div></div>
+</div>
+
+<!-- ==================== MÓDULO 08 ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="mod-badge">08</div>
+    <div class="section-tag">Módulo 08</div>
+    <h1 class="page-title">Crédito Empresarial en USA</h1>
+    <p class="page-subtitle">El activo invisible que puede valer más que tu empresa — constrúyelo desde el día 1</p>
+    <div class="quote-box">"En 12 meses construí un perfil de crédito empresarial y obtuve una línea de $50,000 USD sin garantía personal." <div class="author">— Marco T., Ecuador</div></div>
+    <h2 class="sec-title">Hoja de Ruta: 12 Meses para Construir tu Crédito</h2>
+    <table>
+      <thead><tr><th>Período</th><th>Acción</th><th>Resultado</th></tr></thead>
+      <tbody>
+        <tr class="gold-row"><td><strong>Mes 1–2</strong></td><td>Crear LLC + EIN + cuenta Mercury + DUNS Number en dnb.com</td><td><strong>Base del perfil crediticio creada</strong></td></tr>
+        <tr><td>Mes 2–4</td><td>Abrir 3–5 cuentas Net 30 con proveedores que reporten a D&B</td><td>Primeras tradelines activas</td></tr>
+        <tr><td>Mes 4–6</td><td>Verificar Paydex Score. Apuntar a 80+ puntos.</td><td>Perfil crediticio sólido</td></tr>
+        <tr><td>Mes 6–9</td><td>Aplicar a tarjetas Brex o Ramp (sin SSN)</td><td>Crédito rotativo disponible</td></tr>
+        <tr class="gold-row"><td><strong>Mes 9–12</strong></td><td>Aplicar a líneas de crédito: $5K–$50K sin garantía personal</td><td><strong>Capital en USD para escalar</strong></td></tr>
+      </tbody>
+    </table>
+    <h2 class="sec-title">Net 30 Vendors — Tu Primer Paso para Construir Historial</h2>
+    <table>
+      <thead><tr><th>Proveedor</th><th>¿Qué venden?</th><th>Reporta a</th><th>Aprobación</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Uline</strong></td><td>Empaques y suministros</td><td>D&B + Experian</td><td>⭐⭐⭐⭐</td></tr>
+        <tr><td><strong>Quill (Staples)</strong></td><td>Suministros de oficina</td><td>D&B</td><td>⭐⭐⭐⭐</td></tr>
+        <tr><td><strong>Crown Office Supplies</strong></td><td>Oficina y tecnología</td><td>D&B + Experian</td><td>⭐⭐⭐⭐⭐</td></tr>
+        <tr><td><strong>Summa Office Supplies</strong></td><td>Suministros generales</td><td>D&B</td><td>⭐⭐⭐⭐⭐</td></tr>
+      </tbody>
+    </table>
+    <h2 class="sec-title">Tarjetas Empresariales sin SSN para No Residentes</h2>
+    <table>
+      <thead><tr><th>Tarjeta</th><th>Requiere SSN</th><th>Límite</th><th>Beneficio clave</th></tr></thead>
+      <tbody>
+        <tr class="gold-row"><td><strong>Brex ⭐</strong></td><td>❌ No</td><td>Basado en flujo de caja</td><td>Diseñada para founders extranjeros</td></tr>
+        <tr><td>Ramp</td><td>❌ No</td><td>Requiere saldo mínimo</td><td>1.5% cashback. Sin cuota anual.</td></tr>
+        <tr><td>Amex Business</td><td>⚡ Generalmente sí</td><td>Variable</td><td>Puntos y viajes. Muy reconocida.</td></tr>
+      </tbody>
+    </table>
+    <div class="tip-box">💡 <strong>TIP:</strong> El DUNS Number (Dun & Bradstreet) es el "crédito" empresarial americano. Se obtiene gratis en dnb.com y es el punto de partida de todo tu historial crediticio en USA.</div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">11</div></div>
+</div>
+
+<!-- ==================== MÓDULO 09 ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="mod-badge">09</div>
+    <div class="section-tag">Módulo 09</div>
+    <h1 class="page-title">Cómo Vender Internacionalmente</h1>
+    <p class="page-subtitle">Tu empresa en USA es el puente al mercado más grande del mundo</p>
+    <h2 class="sec-title">Amazon FBA vs FBM — La Guía Completa</h2>
+    <table>
+      <thead><tr><th></th><th>Amazon FBA</th><th>Amazon FBM</th></tr></thead>
+      <tbody>
+        <tr><td><strong>¿Quién envía?</strong></td><td>Amazon almacena y envía por ti</td><td>Tú gestionas el envío</td></tr>
+        <tr><td><strong>Prime Badge</strong></td><td>✅ Incluido automático</td><td>❌ No automático</td></tr>
+        <tr><td><strong>Visibilidad</strong></td><td>⭐⭐⭐⭐⭐ Alta</td><td>⭐⭐⭐ Media</td></tr>
+        <tr><td><strong>Costo</strong></td><td>Storage fee + fulfillment fee</td><td>Solo comisión Amazon</td></tr>
+        <tr class="gold-row"><td><strong>Ideal para</strong></td><td><strong>Private Label · marcas propias · volumen</strong></td><td>Artesanías · productos grandes</td></tr>
+      </tbody>
+    </table>
+    <div class="tip-box"><strong>📦 Requisitos Amazon Seller USA:</strong> ✅ LLC activa con EIN &nbsp; ✅ Cuenta bancaria USA (Mercury recomendado) &nbsp; ✅ Tarjeta de crédito/débito a nombre de la empresa &nbsp; ✅ Pasaporte válido</div>
+    <h2 class="sec-title">Otros Canales de Venta Internacional</h2>
+    <table>
+      <thead><tr><th>Canal</th><th>Tipo</th><th>Comisión</th><th>Mejor para</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Shopify</strong></td><td>E-commerce propio</td><td>Desde $29/mes</td><td>Marcas · tiendas propias</td></tr>
+        <tr><td><strong>Etsy</strong></td><td>Marketplace</td><td>3.5%+listing</td><td>Artesanías · diseño · vintage</td></tr>
+        <tr><td><strong>Upwork</strong></td><td>Freelance</td><td>5–20%</td><td>Servicios profesionales</td></tr>
+        <tr><td><strong>Fiverr</strong></td><td>Freelance</td><td>20%</td><td>Servicios estandarizados</td></tr>
+        <tr><td><strong>Toptal</strong></td><td>Freelance elite</td><td>Variable</td><td>Devs · diseñadores top 3%</td></tr>
+        <tr class="gold-row"><td><strong>Kajabi / Hotmart</strong></td><td>Infoproductos</td><td>5% / $149/mes</td><td>Cursos · ebooks · membresías</td></tr>
+        <tr><td><strong>ThriveCart</strong></td><td>Carrito ventas</td><td>Pago único ~$495</td><td>Upsells · cursos · membresías</td></tr>
+      </tbody>
+    </table>
+    <h2 class="sec-title">¿Cuál canal es mejor para ti?</h2>
+    <div class="two-col">
+      <div class="card" style="border-left:4px solid var(--gold);">
+        <h4>🛍️ Para e-commerce</h4>
+        <p>Empieza con <strong>Amazon FBA</strong> para validar tu producto, luego añade tu tienda <strong>Shopify</strong> propia para construir marca.</p>
+      </div>
+      <div class="card" style="border-left:4px solid var(--blue);">
+        <h4>🎓 Para infoproductos</h4>
+        <p><strong>Kajabi</strong> (mercado inglés) o <strong>Hotmart</strong> (mercado latino) + tu LLC con Stripe para maximizar conversiones.</p>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">12</div></div>
+</div>
+
+<!-- ==================== MÓDULO 10 ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="mod-badge">10</div>
+    <div class="section-tag">Módulo 10</div>
+    <h1 class="page-title">Estrategias Legales para Optimizar Impuestos</h1>
+    <p class="page-subtitle">Paga lo que debes, no un centavo más — 100% dentro de la ley</p>
+    <div class="warn-box"><strong>⚠️ ADVERTENCIA LEGAL:</strong> Este módulo es educativo. Consulta siempre con un CPA antes de implementar cualquier estrategia fiscal. Cada situación es única.</div>
+    <div class="tip-box" style="margin-bottom:12px;">
+      <strong>01. 🏆 La LLC No Taxada — 0% de impuestos federales en USA</strong><br>
+      La estrategia más poderosa para no residentes. Condiciones:<br>
+      • Ser no residente y no ciudadano americano<br>
+      • Prestar servicios o vender desde fuera de USA<br>
+      • No tener empleados ni oficina física en USA<br>
+      • Presentar Form 5472 + 1120 anualmente al IRS
+    </div>
+    <div class="tip-box" style="background:#f0fdf4; border-left-color:var(--green); border-color:#bbf7d0; margin-bottom:12px;">
+      <strong>02. 🛡️ Separación Empresa-Persona (Corporate Veil)</strong><br>
+      Protege tus activos personales de demandas o deudas empresariales:<br>
+      • NUNCA mezcles cuentas personales y empresariales<br>
+      • Todos los gastos del negocio deben salir de la cuenta de la empresa<br>
+      • Págarte una distribución formal y documentada<br>
+      • Mantener registros contables actualizados (QuickBooks o Wave)
+    </div>
+    <div class="tip-box" style="background:#fffbeb; border-left-color:var(--gold2); border-color:#fde68a; margin-bottom:12px;">
+      <strong>03. 💰 Maximizar Deducciones Empresariales</strong><br>
+      Reduce tu base imponible con gastos legítimos del negocio:<br>
+      • Software: Zoom, Slack, Adobe, Notion, Canva<br>
+      • Publicidad: Facebook Ads, Google Ads, influencers<br>
+      • Viajes de negocios: vuelos, hoteles, comidas en reuniones<br>
+      • Equipos: computador, cámara, monitor<br>
+      • Educación y honorarios profesionales: contador, consultor
+    </div>
+    <div class="tip-box" style="background:#faf5ff; border-left-color:#9333ea; border-color:#e9d5ff; margin-bottom:12px;">
+      <strong>04. 🏗️ Estructura Holding para Múltiples Negocios</strong><br>
+      Para emprendedores con varios negocios — protección y privacidad máxima:<br>
+      • LLC holding en Wyoming (dueña de todo — máxima privacidad)<br>
+      • LLCs operativas separadas para cada negocio o propiedad<br>
+      • Si una LLC tiene problemas, las otras no se afectan<br>
+      • Ideal para: Amazon + Real Estate + Servicios digitales
+    </div>
+    <div class="success-box">✅ <strong>TIP:</strong> Documenta TODO. Un gasto sin documentación no existe ante el IRS. Gasto documentado = impuesto reducido legalmente. Usa QuickBooks o Wave desde el día 1.</div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">13</div></div>
+</div>
+
+<!-- ==================== MÓDULO 11 — Caso 1 y 2 ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="mod-badge">11</div>
+    <div class="section-tag">Módulo 11</div>
+    <h1 class="page-title">6 Casos Prácticos Reales</h1>
+    <p class="page-subtitle">Emprendedores latinos que ya lo hicieron — aprende de su experiencia</p>
+    <div class="case-box">
+      <div class="case-header">
+        <div class="case-icon">🇨🇴</div>
+        <div><h3>Caso 1: Agencia de Marketing Digital</h3><span>Valentina · Colombia</span></div>
+      </div>
+      <p style="color:rgba(255,255,255,0.7); font-size:12.5px; margin-bottom:10px;"><strong style="color:rgba(255,255,255,0.9);">Situación:</strong> Tenía clientes en USA que no podían pagarle. Stripe rechazado. PayPal bloqueado.</p>
+      <div class="case-structure">📋 Estructura: LLC en Wyoming + Mercury + Stripe</div>
+      <div class="case-results">
+        <div class="case-result">Cuenta Mercury abierta en 5 días desde Colombia</div>
+        <div class="case-result">Stripe activado en 48 horas con su LLC</div>
+        <div class="case-result">Comenzó a aceptar tarjetas de crédito internacionales</div>
+        <div class="case-result">Aumentó tarifas un 40% al posicionarse como empresa americana</div>
+      </div>
+      <div class="case-highlight">💰 De $800 USD/mes → $4,200 USD/mes en solo 90 días</div>
+    </div>
+    <div class="case-box" style="margin-top:14px;">
+      <div class="case-header">
+        <div class="case-icon">🇲🇽</div>
+        <div><h3>Caso 2: Amazon FBA Seller</h3><span>Rodrigo · México</span></div>
+      </div>
+      <p style="color:rgba(255,255,255,0.7); font-size:12.5px; margin-bottom:10px;"><strong style="color:rgba(255,255,255,0.9);">Situación:</strong> Quería vender en Amazon USA pero su cuenta era rechazada sin empresa americana.</p>
+      <div class="case-structure">📋 Estructura: LLC en Delaware + Mercury + Amazon Seller Central</div>
+      <div class="case-results">
+        <div class="case-result">LLC registrada en 7 días. EIN obtenido en 2 semanas por fax</div>
+        <div class="case-result">Amazon Seller Account activado con la LLC</div>
+        <div class="case-result">Registró su marca en Amazon Brand Registry</div>
+        <div class="case-result">Lanzó su primer producto Private Label en 60 días</div>
+      </div>
+      <div class="case-highlight">💰 $87,000 USD en ventas en su primer año en Amazon USA</div>
+    </div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">14</div></div>
+</div>
+
+<!-- ==================== MÓDULO 11 — Caso 3 y 4 ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">Módulo 11 — Continuación</div>
+    <h1 class="page-title">Casos Prácticos — Parte 2</h1>
+    <p class="page-subtitle">Más historias de éxito de emprendedores latinos</p>
+    <div class="case-box">
+      <div class="case-header">
+        <div class="case-icon">🇻🇪</div>
+        <div><h3>Caso 3: Inversión en Real Estate</h3><span>Carlos · Venezuela</span></div>
+      </div>
+      <p style="color:rgba(255,255,255,0.7); font-size:12.5px; margin-bottom:10px;"><strong style="color:rgba(255,255,255,0.9);">Situación:</strong> Quería comprar propiedades en Florida pero no podía hacerlo de forma segura sin proteger su identidad y activos.</p>
+      <div class="case-structure">📋 Estructura: LLC Holding Wyoming + LLCs en Florida (una por propiedad)</div>
+      <div class="case-results">
+        <div class="case-result">Estructura holding protege su identidad completamente</div>
+        <div class="case-result">Cada propiedad en su propia LLC — reduce riesgo legal</div>
+        <div class="case-result">Ingresos de alquiler en USD sin restricciones</div>
+        <div class="case-result">Activos protegidos ante cualquier demanda de inquilinos</div>
+      </div>
+      <div class="case-highlight">💰 3 propiedades en Miami-Dade · $6,800 USD/mes en rentas pasivas</div>
+    </div>
+    <div class="case-box" style="margin-top:14px;">
+      <div class="case-header">
+        <div class="case-icon">🇦🇷</div>
+        <div><h3>Caso 4: Freelancer de Software</h3><span>Sebastián · Argentina</span></div>
+      </div>
+      <p style="color:rgba(255,255,255,0.7); font-size:12.5px; margin-bottom:10px;"><strong style="color:rgba(255,255,255,0.9);">Situación:</strong> Cobraba en dólares por Toptal pero Argentina retenía y devaluaba sus ingresos.</p>
+      <div class="case-structure">📋 Estructura: LLC en Wyoming + Cuenta Mercury</div>
+      <div class="case-results">
+        <div class="case-result">Los pagos de Toptal van directo a Mercury en USD</div>
+        <div class="case-result">El dinero permanece fuera del sistema bancario argentino</div>
+        <div class="case-result">Solo convierte lo necesario para gastos locales</div>
+        <div class="case-result">El resto lo invierte en ETFs americanos desde Mercury</div>
+      </div>
+      <div class="case-highlight">💰 Ahorro promedio: $1,200 USD/mes en retenciones evitadas</div>
+    </div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">15</div></div>
+</div>
+
+<!-- ==================== MÓDULO 11 — Caso 5 y 6 ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">Módulo 11 — Continuación</div>
+    <h1 class="page-title">Casos Prácticos — Parte 3</h1>
+    <p class="page-subtitle">Los 6 casos completos de éxito</p>
+    <div class="case-box">
+      <div class="case-header">
+        <div class="case-icon">🇵🇪</div>
+        <div><h3>Caso 5: Creadora de Infoproductos</h3><span>Luciana · Perú</span></div>
+      </div>
+      <p style="color:rgba(255,255,255,0.7); font-size:12.5px; margin-bottom:10px;"><strong style="color:rgba(255,255,255,0.9);">Situación:</strong> Tenía academia de cursos pero perdía el 60% de ventas por no aceptar tarjeta de crédito internacional.</p>
+      <div class="case-structure">📋 Estructura: LLC en Wyoming + Stripe + ThriveCart</div>
+      <div class="case-results">
+        <div class="case-result">Stripe activado en 48 hrs con su LLC de Wyoming</div>
+        <div class="case-result">ThriveCart integrado para upsells y suscripciones</div>
+        <div class="case-result">Tasa de conversión aumentó un 65%</div>
+        <div class="case-result">Lanzó su programa premium a $997 USD</div>
+      </div>
+      <div class="case-highlight">💰 Su primer lanzamiento post-LLC: $23,000 USD en 7 días</div>
+    </div>
+    <div class="case-box" style="margin-top:14px;">
+      <div class="case-header">
+        <div class="case-icon">🇪🇨</div>
+        <div><h3>Caso 6: Holding — Amazon FBA + Real Estate</h3><span>Marco · Ecuador</span></div>
+      </div>
+      <p style="color:rgba(255,255,255,0.7); font-size:12.5px; margin-bottom:10px;"><strong style="color:rgba(255,255,255,0.9);">Situación:</strong> Quería combinar Amazon FBA y propiedades en USA con máxima protección de activos.</p>
+      <div class="case-structure">📋 Estructura: Holding LLC Wyoming + LLC Delaware (Amazon) + LLC Florida (Real Estate)</div>
+      <div class="case-results">
+        <div class="case-result">Wyoming LLC dueña de todo — máxima privacidad</div>
+        <div class="case-result">Delaware LLC opera Amazon FBA de forma independiente</div>
+        <div class="case-result">Florida LLC administra 2 propiedades de alquiler</div>
+        <div class="case-result">Si una LLC falla, las otras no se afectan</div>
+      </div>
+      <div class="case-highlight">💰 $12,000 USD/mes combinando Amazon + rentas inmobiliarias</div>
+    </div>
+    <div class="success-box" style="margin-top:14px;">✅ <strong>¿Cuál caso se parece más a tu situación?</strong> Agenda tu asesoría gratuita 1:1 y te ayudamos a diseñar exactamente la misma estructura para tu negocio. <strong>llevatunegocioausa@gmail.com</strong></div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">16</div></div>
+</div>
+
+<!-- ==================== MÓDULO 12 — Recursos ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="mod-badge">12</div>
+    <div class="section-tag">Módulo 12</div>
+    <h1 class="page-title">Recursos y Herramientas Recomendadas</h1>
+    <p class="page-subtitle">Todo lo que necesitas para ejecutar — links oficiales y herramientas probadas</p>
+    <div class="res-section">
+      <h3>🏛️ Sitios Oficiales del Gobierno</h3>
+      <table>
+        <thead><tr><th>Herramienta</th><th>Sitio web</th><th>Para qué sirve</th></tr></thead>
+        <tbody>
+          <tr><td><strong>IRS</strong></td><td>irs.gov</td><td>EIN · formularios · guías no residentes</td></tr>
+          <tr><td><strong>SBA</strong></td><td>sba.gov</td><td>Recursos para pequeñas empresas</td></tr>
+          <tr><td><strong>Wyoming Secretary of State</strong></td><td>sos.wyo.gov</td><td>Registro LLC Wyoming</td></tr>
+          <tr><td><strong>Delaware Division of Corps</strong></td><td>corp.delaware.gov</td><td>Registro Delaware</td></tr>
+          <tr><td><strong>EDGAR (SEC)</strong></td><td>sec.gov/edgar</td><td>Registros públicos corporativos</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="res-section">
+      <h3>🏦 Bancarias y de Pagos</h3>
+      <table>
+        <thead><tr><th>Herramienta</th><th>Sitio web</th><th>Para qué sirve</th></tr></thead>
+        <tbody>
+          <tr class="gold-row"><td><strong>Mercury ⭐</strong></td><td>mercury.com</td><td>Banco digital #1 para LLC de no residentes</td></tr>
+          <tr><td>Relay</td><td>relayfi.com</td><td>Multi-cuenta para organizar finanzas</td></tr>
+          <tr><td>Wise</td><td>wise.com</td><td>Multi-divisa · conversión al tipo real</td></tr>
+          <tr class="gold-row"><td><strong>Stripe ⭐</strong></td><td>stripe.com</td><td>Pasarela de pago con tarjeta global</td></tr>
+          <tr><td>PayPal Biz</td><td>paypal.com/business</td><td>Pagos internacionales</td></tr>
+          <tr><td>Payoneer</td><td>payoneer.com</td><td>Amazon · Upwork · Fiverr</td></tr>
+          <tr><td>Brex</td><td>brex.com</td><td>Tarjeta empresarial sin SSN</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="res-section">
+      <h3>📊 Contabilidad y Finanzas</h3>
+      <table>
+        <thead><tr><th>Herramienta</th><th>Sitio web</th><th>Para qué sirve</th></tr></thead>
+        <tbody>
+          <tr><td><strong>QuickBooks Online</strong></td><td>quickbooks.intuit.com</td><td>Estándar para pymes en USA</td></tr>
+          <tr><td><strong>Wave</strong></td><td>waveapps.com</td><td>Contabilidad gratuita</td></tr>
+          <tr><td><strong>Xero</strong></td><td>xero.com</td><td>Alternativa premium a QuickBooks</td></tr>
+          <tr><td><strong>Dun & Bradstreet</strong></td><td>dnb.com</td><td>DUNS Number y crédito empresarial</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">17</div></div>
+</div>
+
+<!-- ==================== MÓDULO 12 pág 2 ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">Módulo 12 — Continuación</div>
+    <h1 class="page-title">Recursos — E-commerce y Formación de Empresas</h1>
+    <p class="page-subtitle">Plataformas de venta y agentes registrados de confianza</p>
+    <div class="res-section">
+      <h3>🛒 E-Commerce y Ventas</h3>
+      <table>
+        <thead><tr><th>Herramienta</th><th>Sitio web</th><th>Para qué sirve</th></tr></thead>
+        <tbody>
+          <tr class="gold-row"><td><strong>Shopify ⭐</strong></td><td>shopify.com</td><td>Tienda online — desde $29/mes</td></tr>
+          <tr><td>Amazon Seller</td><td>sellercentral.amazon.com</td><td>Portal vendedores Amazon</td></tr>
+          <tr><td>ThriveCart</td><td>thrivecart.com</td><td>Carrito para infoproductos</td></tr>
+          <tr><td>Etsy</td><td>etsy.com</td><td>Marketplace artesanías y digital</td></tr>
+          <tr><td>Hotmart</td><td>hotmart.com</td><td>Infoproductos en Latinoamérica</td></tr>
+          <tr><td>Kajabi</td><td>kajabi.com</td><td>Cursos y membresías en inglés</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="res-section">
+      <h3>🏢 Formación de Empresas y Agentes Registrados</h3>
+      <table>
+        <thead><tr><th>Herramienta</th><th>Sitio web</th><th>Para qué sirve</th></tr></thead>
+        <tbody>
+          <tr class="gold-row"><td><strong>Northwest Registered Agent ⭐</strong></td><td>northwestregisteredagent.com</td><td>Agente registrado confiable</td></tr>
+          <tr><td>Stripe Atlas</td><td>stripe.com/atlas</td><td>LLC/Corp + cuenta en un solo paso</td></tr>
+          <tr><td>Registered Agents Inc.</td><td>registeredagentsinc.com</td><td>Opción económica para agente</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="divider"></div>
+    <h2 class="sec-title">Checklist de Herramientas Esenciales</h2>
+    <div class="two-col">
+      <div>
+        <ul class="checklist">
+          <li>Cuenta en Mercury (cuenta bancaria)</li>
+          <li>Cuenta en Stripe (cobros tarjeta)</li>
+          <li>Cuenta en Wise (conversión divisas)</li>
+          <li>EIN obtenido en irs.gov</li>
+          <li>LLC registrada en Wyoming o Delaware</li>
+          <li>Agente registrado contratado</li>
+        </ul>
+      </div>
+      <div>
+        <ul class="checklist">
+          <li>QuickBooks o Wave configurado</li>
+          <li>DUNS Number en dnb.com</li>
+          <li>Form 5472 + 1120 agendados</li>
+          <li>CPA americano contratado</li>
+          <li>Tarjeta Brex o Ramp solicitada</li>
+          <li>Asesoría 1:1 agendada ✅</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">18</div></div>
+</div>
+
+<!-- ==================== BONOS ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">Bonos Exclusivos</div>
+    <h1 class="page-title">🎁 Bonos Exclusivos Incluidos</h1>
+    <p class="page-subtitle">Al adquirir esta guía, recibes estos bonos de alto valor sin costo adicional</p>
+    <div class="bonus-card">
+      <div class="bonus-num">Bono #1 — El Más Valioso</div>
+      <h3>🎯 Asesoría Personalizada Gratuita 1:1 con Especialista</h3>
+      <p>Una sesión privada con nuestro especialista en empresas en USA, sin costo adicional.</p>
+      <ul class="checklist" style="margin-top:10px;">
+        <li>Analizamos tu caso: país, modelo de negocio, ingresos y objetivos</li>
+        <li>Te recomendamos la estructura ideal y el estado correcto para registrar</li>
+        <li>Resolvemos TODAS tus dudas sobre impuestos, bancos y operación</li>
+        <li>Si deseas avanzar con la creación de tu empresa, nuestro equipo te acompaña</li>
+      </ul>
+      <div style="margin-top:12px; background:rgba(245,166,35,0.1); border-radius:8px; padding:10px 14px; font-size:13px;">
+        <strong style="text-decoration:line-through; color:var(--gray);">Valor real: $200 USD</strong> &nbsp;→&nbsp; <strong style="color:var(--gold2); font-size:15px;">Para ti: GRATUITA ✅</strong>
+      </div>
+    </div>
+    <div class="bonus-card">
+      <div class="bonus-num">Bono #2</div>
+      <h3>🏦 Lista Completa de Bancos y Fintechs Recomendados</h3>
+      <p>Lista curada con más de 20 opciones para no residentes en USA.</p>
+      <ul class="checklist" style="margin-top:10px;">
+        <li>Clasificados por: aceptan extranjeros · requieren viaje · tienen Zelle</li>
+        <li>Incluye comisiones, requisitos y calificación de facilidad de apertura</li>
+        <li>Actualizada regularmente para reflejar cambios del mercado financiero</li>
+        <li>Formato listo para usar — toma una decisión informada en minutos</li>
+      </ul>
+    </div>
+    <div class="bonus-card">
+      <div class="bonus-num">Bono #3</div>
+      <h3>♾️ Actualizaciones de Por Vida</h3>
+      <p>Las leyes cambian. Las plataformas evolucionan. Tú siempre tendrás lo más reciente.</p>
+      <ul class="checklist" style="margin-top:10px;">
+        <li>Recibes todas las actualizaciones futuras sin costo adicional</li>
+        <li>Notificaciones cuando hay cambios en legislación o plataformas clave</li>
+        <li>Acceso a nuevos módulos y casos prácticos que se agreguen</li>
+      </ul>
+      <div style="margin-top:10px; font-size:12px; color:var(--gray); font-style:italic;">Valor: Incalculable — siempre estarás un paso adelante.</div>
+    </div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">19</div></div>
+</div>
+
+<!-- ==================== CIERRE FINAL ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">Cierre</div>
+    <h1 class="page-title">El Momento de Actuar es Ahora</h1>
+    <div class="divider"></div>
+    <div class="quote-box" style="font-size:16px; text-align:center; padding:20px 30px;">
+      "La diferencia entre los que facturan en dólares y los que siguen atascados no es el talento.<br><strong>Es la decisión de actuar.</strong>"
+    </div>
+    <p style="text-align:center; font-size:14px; color:#555; margin:16px 0;">Has llegado al final. Ahora tienes todo para tomar la decisión correcta:</p>
+    <div class="two-col">
+      <div>
+        <ul class="checklist">
+          <li>Sabes qué es una LLC y una C-Corp — y cuál te conviene</li>
+          <li>Entiendes el sistema tributario americano para no residentes</li>
+          <li>Conoces los mejores estados, bancos y pasarelas de pago</li>
+        </ul>
+      </div>
+      <div>
+        <ul class="checklist">
+          <li>Sabes cómo cobrar con Stripe, PayPal y Mercury</li>
+          <li>Tienes el roadmap para construir crédito en USA</li>
+          <li>Viste 6 casos reales de emprendedores que ya lo lograron</li>
+        </ul>
+      </div>
+    </div>
+    <div class="cta-box">
+      <h2>🚀 Solicita tu Asesoría Gratuita 1:1 Ahora</h2>
+      <p>Un especialista en creación de empresas en USA analizará tu caso, resolverá todas tus dudas y te orientará en el camino correcto para tu negocio.</p>
+      <a href="https://pay.hotmart.com/G105528540G?off=o3um5hwo&checkoutMode=10" class="cta-btn">Comprar Guía + Asesoría — Solo $15 USD →</a>
+      <div class="cta-email">📧 llevatunegocioausa@gmail.com</div>
+      <div class="cta-meta">Sin costo adicional · Respuesta en menos de 24 hrs · +800 empresarios asesorados</div>
+    </div>
+    <div style="margin-top:16px; text-align:center; padding:16px; background:var(--light); border-radius:10px;">
+      <div style="font-family:'Playfair Display',serif; font-size:18px; color:var(--navy); font-weight:700;">Lleva tu Negocio a <span style="color:var(--gold);">USA</span></div>
+      <div style="font-size:11px; color:var(--gray); margin-top:6px;">© 2026 Lleva tu Negocio a USA — Todos los derechos reservados</div>
+      <div style="font-size:11px; color:var(--gray); margin-top:2px;">llevatunegocioausa@gmail.com · usa-llc-path.lovable.app</div>
+    </div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">20</div></div>
+</div>
+
+
+<!-- ==================== PÁG 21 — Paso a Paso: Crea tu LLC ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">Guía de Acción</div>
+    <h1 class="page-title">Paso a Paso: Crea tu LLC en Wyoming</h1>
+    <p class="page-subtitle">El proceso completo desde cero — sin salir de tu país</p>
+    <div class="step-grid">
+      <div class="step-item"><div class="step-num">1</div><div class="step-content"><h4>Elige el nombre de tu empresa</h4><p>Debe terminar en "LLC". Verifica disponibilidad en <strong>sos.wyo.gov</strong>. Elige un nombre que transmita profesionalismo.</p></div></div>
+      <div class="step-item"><div class="step-num">2</div><div class="step-content"><h4>Contrata un Agente Registrado</h4><p>Obligatorio en Wyoming. Recomendado: <strong>Northwest Registered Agent</strong> (~$39/año) — privacidad total garantizada.</p></div></div>
+      <div class="step-item"><div class="step-num">3</div><div class="step-content"><h4>Presenta los Articles of Organization</h4><p>Formulario oficial en <strong>sos.wyo.gov</strong>. Costo: $100 USD. Tiempo de procesamiento: 3–7 días hábiles.</p></div></div>
+      <div class="step-item"><div class="step-num">4</div><div class="step-content"><h4>Elabora tu Operating Agreement</h4><p>Documento interno que define las reglas de tu empresa. Esencial para abrir cuentas bancarias y protección legal.</p></div></div>
+      <div class="step-item"><div class="step-num">5</div><div class="step-content"><h4>Obtén tu EIN</h4><p>El "NIT" de tu empresa. Gratis en <strong>irs.gov</strong>. Para extranjeros: por fax o teléfono. Tiempo: 1–4 semanas.</p></div></div>
+      <div class="step-item"><div class="step-num">6</div><div class="step-content"><h4>Abre tu cuenta Mercury</h4><p>Con LLC + EIN + pasaporte en <strong>mercury.com</strong>. 100% online. Tiempo: 3–7 días.</p></div></div>
+      <div class="step-item"><div class="step-num">7</div><div class="step-content"><h4>Activa Stripe</h4><p>Con LLC + EIN + cuenta Mercury. Tiempo: 24–48 horas. ¡Ya cobras con tarjeta a clientes del mundo entero!</p></div></div>
+    </div>
+    <div class="success-box">✅ <strong>Tiempo total estimado:</strong> 2–5 semanas desde cero hasta LLC activa con cuenta bancaria y Stripe funcionando.</div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">21</div></div>
+</div>
+
+<!-- ==================== PÁG 22 — Costos reales ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">Guía de Acción</div>
+    <h1 class="page-title">Costos Reales de Tener una LLC en USA</h1>
+    <p class="page-subtitle">Transparencia total — sin sorpresas ni costos ocultos</p>
+    <h2 class="sec-title">Costos de Creación (Una sola vez)</h2>
+    <table>
+      <thead><tr><th>Concepto</th><th>Wyoming</th><th>Delaware</th><th>Notas</th></tr></thead>
+      <tbody>
+        <tr class="gold-row"><td><strong>Filing fee (estado)</strong></td><td><strong>$100</strong></td><td>$90</td><td>Pago al estado al registrar</td></tr>
+        <tr><td>Agente registrado (1er año)</td><td>$39–$150</td><td>$50–$200</td><td>Northwest recomendado</td></tr>
+        <tr><td>Operating Agreement</td><td>$0–$200</td><td>$0–$200</td><td>Puedes hacerlo tú mismo</td></tr>
+        <tr><td>EIN (IRS)</td><td><strong>$0 GRATIS</strong></td><td><strong>$0 GRATIS</strong></td><td>Directamente en irs.gov</td></tr>
+        <tr class="gold-row"><td><strong>TOTAL CREACIÓN</strong></td><td><strong>$139–$450</strong></td><td>$140–$490</td><td>—</td></tr>
+      </tbody>
+    </table>
+    <h2 class="sec-title">Costos Anuales de Mantenimiento</h2>
+    <table>
+      <thead><tr><th>Concepto</th><th>Wyoming</th><th>Delaware</th><th>Notas</th></tr></thead>
+      <tbody>
+        <tr class="gold-row"><td><strong>Annual Report</strong></td><td><strong>$60</strong></td><td>$50+</td><td>Obligatorio cada año</td></tr>
+        <tr><td>Agente registrado (anual)</td><td>$39–$150</td><td>$50–$200</td><td>Si usas servicio externo</td></tr>
+        <tr><td>Franchise Tax</td><td><strong>$0</strong></td><td>$300 corps / $0 LLC sin ops</td><td>Wyoming: cero impuesto</td></tr>
+        <tr><td>CPA / Contador</td><td>$200–$500</td><td>$200–$500</td><td>Para Form 5472 + 1120</td></tr>
+        <tr class="gold-row"><td><strong>TOTAL ANUAL</strong></td><td><strong>$299–$710</strong></td><td>$600–$1,050</td><td>—</td></tr>
+      </tbody>
+    </table>
+    <h2 class="sec-title">ROI Real</h2>
+    <div class="two-col">
+      <div class="card" style="background:var(--navy); border:none;"><h4 style="color:var(--gold);">Sin LLC</h4><p style="color:rgba(255,255,255,0.7);">Stripe bloqueado. Sin acceso a clientes USA. Retenciones bancarias. Sin crédito en dólares.</p></div>
+      <div class="card" style="background:#f0fdf4; border-color:#bbf7d0;"><h4 style="color:#15803d;">Con LLC Wyoming</h4><p>Stripe activo. Tarifas 30–50% más altas. Mercury $0/mes. Costo total: <strong>~$400/año</strong>. ROI: 1,700%.</p></div>
+    </div>
+    <div class="tip-box"><strong>💡 Cálculo:</strong> Si ganas $2,000/mes y subes tarifas 30%, ganas $600 más/mes = $7,200/año extra. Tu LLC cuesta $400/año. <strong>ROI: 1,700%</strong>.</div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">22</div></div>
+</div>
+
+<!-- ==================== PÁG 23 — EIN en detalle ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">Guía Técnica</div>
+    <h1 class="page-title">Cómo Obtener tu EIN como Extranjero</h1>
+    <p class="page-subtitle">El número fiscal de tu empresa — gratis y esencial</p>
+    <p>El EIN (Employer Identification Number) es el número fiscal de tu empresa ante el IRS. Sin él, no puedes abrir cuentas bancarias, activar Stripe, ni presentar formularios al IRS.</p>
+    <div class="two-col" style="margin:14px 0;">
+      <div class="card" style="border-left:3px solid var(--green);"><h4>Para qué sirve el EIN</h4><p>Abrir Mercury o Chase · Activar Stripe y PayPal · Presentar impuestos al IRS · Aplicar a crédito empresarial · Registrarte en Amazon Seller</p></div>
+      <div class="card" style="border-left:3px solid var(--red);"><h4>Sin EIN no puedes</h4><p>Abrir ningún banco USA · Activar Stripe · Registrarte en Amazon Seller · Solicitar tarjeta Brex o Ramp · Presentar formularios IRS</p></div>
+    </div>
+    <h2 class="sec-title">Métodos para Obtener tu EIN como No Residente</h2>
+    <table>
+      <thead><tr><th>Método</th><th>Tiempo</th><th>Costo</th><th>Disponible para</th></tr></thead>
+      <tbody>
+        <tr><td>Online en irs.gov</td><td>Inmediato</td><td>$0</td><td>Solo residentes USA</td></tr>
+        <tr class="gold-row"><td><strong>Por teléfono (IRS: 267-941-1099)</strong></td><td><strong>Inmediato</strong></td><td><strong>$0</strong></td><td><strong>✅ Extranjeros (en inglés)</strong></td></tr>
+        <tr><td>Por fax (Form SS-4)</td><td>4 semanas</td><td>$0</td><td>✅ Extranjeros</td></tr>
+        <tr><td>Por correo postal</td><td>4–8 semanas</td><td>$0</td><td>✅ Extranjeros</td></tr>
+        <tr><td>Agente / servicio externo</td><td>2–3 semanas</td><td>$50–$150</td><td>✅ Extranjeros</td></tr>
+      </tbody>
+    </table>
+    <h2 class="sec-title">EIN por Teléfono — Método más Rápido</h2>
+    <div class="step-grid">
+      <div class="step-item"><div class="step-num">1</div><div class="step-content"><h4>Completa el Form SS-4</h4><p>Descárgalo en irs.gov/forms. Llena todos los campos. Ten a mano documentos de tu LLC antes de llamar.</p></div></div>
+      <div class="step-item"><div class="step-num">2</div><div class="step-content"><h4>Llama al IRS: +1 (267) 941-1099</h4><p>Lunes a Viernes, 6am–11pm hora del Este. La llamada es en inglés. Ten pasaporte y documentos LLC a la mano.</p></div></div>
+      <div class="step-item"><div class="step-num">3</div><div class="step-content"><h4>Responde preguntas del agente</h4><p>Nombre LLC, dirección del agente registrado, tipo de entidad, razón del EIN y tu información personal.</p></div></div>
+      <div class="step-item"><div class="step-num">4</div><div class="step-content"><h4>Recibe tu EIN al instante</h4><p>El agente te da el EIN verbalmente y lo confirma por escrito (CP 575). ¡Guárdalo — lo usarás para todo!</p></div></div>
+    </div>
+    <div class="warn-box"><strong>Al llamar al IRS:</strong> Habla en inglés. Frase útil: <em>"I'm calling to apply for an EIN for my foreign-owned single-member LLC."</em></div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">23</div></div>
+</div>
+
+<!-- ==================== PÁG 24 — Stripe guía completa ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">Herramientas de Cobro</div>
+    <h1 class="page-title">Stripe: Guía Completa para No Residentes</h1>
+    <p class="page-subtitle">Actívalo en 48 horas y cobra tarjetas de 195 países</p>
+    <div class="quote-box">"Antes perdía el 60% de mis ventas porque no aceptaba tarjeta. Con Stripe y mi LLC mis conversiones se triplicaron en 30 días." <div class="author">— Camila V., Chile</div></div>
+    <h2 class="sec-title">¿Por qué Stripe es la herramienta #1?</h2>
+    <div class="two-col">
+      <div class="card"><h4>🌎 Alcance global</h4><p>195+ países · 135+ monedas · Visa, Mastercard, Amex, Apple Pay, Google Pay.</p></div>
+      <div class="card"><h4>🔗 Integraciones</h4><p>Shopify · WooCommerce · Kajabi · ThriveCart · Hotmart · Teachable · Podia y cientos más.</p></div>
+      <div class="card"><h4>📊 Dashboard potente</h4><p>Reportes en tiempo real · suscripciones · facturas automáticas · gestión de reembolsos.</p></div>
+      <div class="card"><h4>🔒 Seguridad PCI DSS</h4><p>Nivel 1 de cumplimiento. Stripe Radar para protección anti-fraude. Confiado por millones.</p></div>
+    </div>
+    <h2 class="sec-title">Requisitos para Activar Stripe</h2>
+    <ul class="checklist">
+      <li>LLC activa con Articles of Organization</li>
+      <li>EIN emitido por el IRS</li>
+      <li>Cuenta bancaria en USA (Mercury recomendado)</li>
+      <li>Pasaporte válido para verificación de identidad</li>
+      <li>Dirección de la empresa (la de tu agente registrado)</li>
+      <li>Número de teléfono (puede ser de tu país)</li>
+    </ul>
+    <h2 class="sec-title">Activación en 48 Horas</h2>
+    <div class="step-grid">
+      <div class="step-item"><div class="step-num">1</div><div class="step-content"><h4>Regístrate en stripe.com</h4><p>Selecciona "United States" como país. Usa el nombre exacto de tu LLC.</p></div></div>
+      <div class="step-item"><div class="step-num">2</div><div class="step-content"><h4>Completa el perfil</h4><p>Ingresa EIN, dirección LLC y describe tu negocio con claridad. Evita descripciones vagas.</p></div></div>
+      <div class="step-item"><div class="step-num">3</div><div class="step-content"><h4>Verifica tu identidad</h4><p>Sube foto de pasaporte. Proceso automático: 24–48 hrs.</p></div></div>
+      <div class="step-item"><div class="step-num">4</div><div class="step-content"><h4>Conecta Mercury</h4><p>Agrega datos bancarios de Mercury. Depósitos llegan en 2 días hábiles.</p></div></div>
+    </div>
+    <div class="tip-box"><strong>💡 Comisión Stripe:</strong> 2.9% + $0.30 por transacción con tarjetas USA. Tarjetas internacionales: +1.5%. Para suscripciones puedes negociar tarifas menores con el tiempo.</div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">24</div></div>
+</div>
+
+<!-- ==================== PÁG 25 — Wise guía completa ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">Herramientas de Cobro</div>
+    <h1 class="page-title">Wise: Mueve Dinero sin Perder en el Cambio</h1>
+    <p class="page-subtitle">Conversión de divisas al tipo de cambio real — sin comisiones ocultas</p>
+    <p>Wise te permite cuentas en múltiples monedas y convertir divisas al tipo de cambio real del mercado, con comisiones de apenas 0.4–1.5%. Ideal para recibir USD y convertir a tu moneda local solo lo necesario.</p>
+    <h2 class="sec-title">¿Qué puede hacer Wise por tu LLC?</h2>
+    <table>
+      <thead><tr><th>Función</th><th>Descripción</th><th>Costo</th></tr></thead>
+      <tbody>
+        <tr class="gold-row"><td><strong>Cuenta USD virtual</strong></td><td>Número de cuenta y routing americano para recibir pagos ACH/Wire</td><td><strong>$0 apertura</strong></td></tr>
+        <tr><td>Conversión de divisas</td><td>USD a COP, MXN, ARS, PEN, CLP, EUR, etc. al tipo real</td><td>0.4–1.5%</td></tr>
+        <tr><td>Transferencias internacionales</td><td>Envío a 80+ países en 50+ monedas</td><td>Desde $0.50</td></tr>
+        <tr><td>Tarjeta Wise</td><td>Débito Visa internacional para gastos en cualquier moneda</td><td>$9 una vez</td></tr>
+        <tr><td>Cuentas multi-moneda</td><td>Mantén saldos en USD, EUR, GBP y más simultáneamente</td><td>$0</td></tr>
+      </tbody>
+    </table>
+    <h2 class="sec-title">Estrategia: Maximiza tus Dólares</h2>
+    <div class="step-grid">
+      <div class="step-item"><div class="step-num">1</div><div class="step-content"><h4>Recibe en Mercury</h4><p>Clientes pagan via Stripe/ACH/Wire a tu cuenta Mercury en USD.</p></div></div>
+      <div class="step-item"><div class="step-num">2</div><div class="step-content"><h4>Transfiere a Wise</h4><p>Solo el dinero que necesitas convertir. El resto se queda en USD en Mercury.</p></div></div>
+      <div class="step-item"><div class="step-num">3</div><div class="step-content"><h4>Convierte al mejor momento</h4><p>Wise muestra el tipo real en tiempo real. Convierte cuando el dólar esté más alto.</p></div></div>
+      <div class="step-item"><div class="step-num">4</div><div class="step-content"><h4>Retira a tu banco local</h4><p>Llega en 1–2 días hábiles a Bancolombia, BBVA México, BCP Perú, etc.</p></div></div>
+    </div>
+    <div class="two-col" style="margin-top:12px;">
+      <div class="card" style="background:#fff8f0; border-color:#fde68a;"><h4>Tip para Colombianos</h4><p>Wise → Bancolombia o Nequi. Tasa 4–6% mejor que giros bancarios o Western Union.</p></div>
+      <div class="card" style="background:#f0fdf4; border-color:#bbf7d0;"><h4>Tip para Argentinos</h4><p>Mercury + Wise = tus dólares fuera del sistema bancario argentino. Convierte solo lo necesario al peso.</p></div>
+    </div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">25</div></div>
+</div>
+
+<!-- ==================== PÁG 26 — Payoneer ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">Herramientas de Cobro</div>
+    <h1 class="page-title">Payoneer: Para Marketplaces y Plataformas Freelance</h1>
+    <p class="page-subtitle">Amazon, Upwork, Fiverr, Airbnb — recibe desde todas las plataformas</p>
+    <p>Payoneer es la solución preferida por vendedores de marketplaces. Permite recibir pagos de Amazon Seller, Upwork, Fiverr, Airbnb y más de 2,000 empresas en todo el mundo.</p>
+    <h2 class="sec-title">Plataformas que Pagan via Payoneer</h2>
+    <table>
+      <thead><tr><th>Plataforma</th><th>Tipo</th><th>Comisión</th><th>Tiempo de pago</th></tr></thead>
+      <tbody>
+        <tr class="gold-row"><td><strong>Amazon Seller</strong></td><td>E-commerce</td><td>1–2%</td><td>Cada 14 días</td></tr>
+        <tr><td>Upwork</td><td>Freelance</td><td>$0 entre cuentas</td><td>Inmediato tras liberación</td></tr>
+        <tr><td>Fiverr</td><td>Freelance</td><td>$0 entre cuentas</td><td>14 días post-entrega</td></tr>
+        <tr><td>Airbnb</td><td>Real estate</td><td>Variable</td><td>24h post check-in</td></tr>
+        <tr><td>Getty Images / Shutterstock</td><td>Contenido</td><td>$0</td><td>Mensual</td></tr>
+      </tbody>
+    </table>
+    <h2 class="sec-title">Payoneer vs Mercury</h2>
+    <div class="two-col">
+      <div class="card" style="border-color:var(--gold);border-width:2px;">
+        <h4>Mercury — Usa cuando:</h4>
+        <p>• Cobras por Stripe o ACH directo<br>• Necesitas Zelle para clientes USA<br>• Quieres cuenta bancaria real con routing<br>• Quieres $0 comisiones mensuales</p>
+      </div>
+      <div class="card" style="border-color:var(--blue);border-width:2px;">
+        <h4>Payoneer — Usa cuando:</h4>
+        <p>• Vendes en Amazon FBA<br>• Trabajas en Upwork o Fiverr<br>• Recibes de 2,000+ empresas globales<br>• Cobras royalties o licencias</p>
+      </div>
+    </div>
+    <h2 class="sec-title">Configuración Óptima con tu LLC</h2>
+    <div class="step-grid">
+      <div class="step-item"><div class="step-num">1</div><div class="step-content"><h4>Crea cuenta Payoneer Business</h4><p>En payoneer.com — necesitas: LLC + EIN + pasaporte + dirección del agente registrado.</p></div></div>
+      <div class="step-item"><div class="step-num">2</div><div class="step-content"><h4>Verifica tu cuenta</h4><p>Sube documentos de la LLC y pasaporte. Aprobación en 2–5 días hábiles.</p></div></div>
+      <div class="step-item"><div class="step-num">3</div><div class="step-content"><h4>Conecta a tu plataforma</h4><p>En Amazon/Upwork/Fiverr, agrega Payoneer como método de pago principal.</p></div></div>
+      <div class="step-item"><div class="step-num">4</div><div class="step-content"><h4>Transfiere a Mercury o banco local</h4><p>Desde Payoneer puedes transferir a Mercury para mantener USD o a tu banco local directamente.</p></div></div>
+    </div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">26</div></div>
+</div>
+
+<!-- ==================== PÁG 27 — FAQ Parte 1 ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">FAQ</div>
+    <h1 class="page-title">Preguntas Frecuentes — Parte 1</h1>
+    <p class="page-subtitle">Las dudas más comunes respondidas con claridad</p>
+    <div style="display:flex;flex-direction:column;gap:13px;margin-top:10px;">
+      <div style="background:var(--light);border-radius:10px;padding:14px 18px;border-left:4px solid var(--gold);">
+        <div style="font-size:14px;font-weight:700;color:var(--navy);margin-bottom:6px;">¿Necesito ir a USA para crear mi LLC?</div>
+        <p>No. El proceso es 100% remoto. Puedes registrar tu LLC en Wyoming o Delaware sin pisar suelo americano. Solo necesitas tus documentos digitalizados y conexión a internet.</p>
+      </div>
+      <div style="background:var(--light);border-radius:10px;padding:14px 18px;border-left:4px solid var(--gold);">
+        <div style="font-size:14px;font-weight:700;color:var(--navy);margin-bottom:6px;">¿Voy a pagar impuestos en USA Y en mi país?</div>
+        <p>Con una LLC No Taxada, no pagas impuestos federales en USA si eres no residente y prestas servicios desde fuera. Los ingresos son "pass-through" y los declaras solo en tu país. Confirma con un CPA tu situación específica.</p>
+      </div>
+      <div style="background:var(--light);border-radius:10px;padding:14px 18px;border-left:4px solid var(--gold);">
+        <div style="font-size:14px;font-weight:700;color:var(--navy);margin-bottom:6px;">¿Qué pasa si no presento los formularios anuales?</div>
+        <p>Multas severas. El Form 5472+1120 tiene multa de <strong>$25,000 USD</strong> por no presentarlo, aunque no hayas tenido ingresos. Costo del contador: $200–500/año. Nunca vale la pena arriesgarse.</p>
+      </div>
+      <div style="background:var(--light);border-radius:10px;padding:14px 18px;border-left:4px solid var(--gold);">
+        <div style="font-size:14px;font-weight:700;color:var(--navy);margin-bottom:6px;">¿Puedo tener más de una LLC?</div>
+        <p>Sí, sin límite. Una estrategia común es una LLC "holding" en Wyoming dueña de múltiples LLCs operativas (una por negocio o propiedad). Esto maximiza protección de activos y privacidad.</p>
+      </div>
+      <div style="background:var(--light);border-radius:10px;padding:14px 18px;border-left:4px solid var(--gold);">
+        <div style="font-size:14px;font-weight:700;color:var(--navy);margin-bottom:6px;">¿Puedo tener socios en mi LLC?</div>
+        <p>Sí. Una LLC puede tener múltiples miembros de cualquier país. En ese caso se trata como "partnership" y debes presentar Form 1065. Cada socio puede ser de cualquier nación.</p>
+      </div>
+      <div style="background:var(--light);border-radius:10px;padding:14px 18px;border-left:4px solid var(--gold);">
+        <div style="font-size:14px;font-weight:700;color:var(--navy);margin-bottom:6px;">¿Puedo contratar empleados con mi LLC?</div>
+        <p>Sí, pero si contratas empleados <em>en USA</em>, tu LLC deja de calificar como no taxada y debes pagar payroll taxes. Para colaboradores latinoamericanos, úsalos como contratistas independientes para mantener la estructura no taxada.</p>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">27</div></div>
+</div>
+
+<!-- ==================== PÁG 28 — FAQ Parte 2 ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">FAQ</div>
+    <h1 class="page-title">Preguntas Frecuentes — Parte 2</h1>
+    <p class="page-subtitle">Más dudas resueltas sobre banca, crédito y operación</p>
+    <div style="display:flex;flex-direction:column;gap:13px;margin-top:10px;">
+      <div style="background:var(--light);border-radius:10px;padding:14px 18px;border-left:4px solid var(--blue);">
+        <div style="font-size:14px;font-weight:700;color:var(--navy);margin-bottom:6px;">¿Cuánto tiempo tarda todo el proceso?</div>
+        <p>LLC: 3–7 días · EIN por teléfono: inmediato · EIN por fax: 4 semanas · Cuenta Mercury: 3–7 días · Stripe activo: 24–48 horas. <strong>Total: 2–5 semanas</strong> para estar 100% operativo.</p>
+      </div>
+      <div style="background:var(--light);border-radius:10px;padding:14px 18px;border-left:4px solid var(--blue);">
+        <div style="font-size:14px;font-weight:700;color:var(--navy);margin-bottom:6px;">¿Mercury acepta todas las nacionalidades?</div>
+        <p>Mercury acepta la gran mayoría de países latinoamericanos: Colombia, México, Argentina, Perú, Ecuador, Chile, Venezuela, Uruguay y más. Si hay restricciones, Relay o Wise son excelentes alternativas.</p>
+      </div>
+      <div style="background:var(--light);border-radius:10px;padding:14px 18px;border-left:4px solid var(--blue);">
+        <div style="font-size:14px;font-weight:700;color:var(--navy);margin-bottom:6px;">¿Es legal no pagar impuestos en USA siendo extranjero?</div>
+        <p>Sí, completamente legal. El IRC establece que los ingresos de extranjeros por servicios prestados <em>fuera</em> de USA no están sujetos a impuestos federales. La LLC No Taxada está 100% prevista en la ley.</p>
+      </div>
+      <div style="background:var(--light);border-radius:10px;padding:14px 18px;border-left:4px solid var(--blue);">
+        <div style="font-size:14px;font-weight:700;color:var(--navy);margin-bottom:6px;">¿Necesito un número de teléfono americano?</div>
+        <p>No es obligatorio. Para Stripe y Mercury puedes usar tu número local con código de país. Para Zelle en Mercury, un número de Google Voice (gratis) con área USA funciona perfectamente.</p>
+      </div>
+      <div style="background:var(--light);border-radius:10px;padding:14px 18px;border-left:4px solid var(--blue);">
+        <div style="font-size:14px;font-weight:700;color:var(--navy);margin-bottom:6px;">¿Qué pasa si cierro mi LLC?</div>
+        <p>La LLC te protege. Si la empresa tiene deudas, en general no afectan tu patrimonio personal (siempre que hayas mantenido la separación empresa-persona). Para cerrarla formalmente presenta "Articles of Dissolution" en el estado donde está registrada.</p>
+      </div>
+      <div style="background:var(--light);border-radius:10px;padding:14px 18px;border-left:4px solid var(--blue);">
+        <div style="font-size:14px;font-weight:700;color:var(--navy);margin-bottom:6px;">¿Puedo vender productos físicos con mi LLC?</div>
+        <p>Sí. Para ventas físicas en USA (Amazon FBA, Shopify con almacén en USA) puede aplicar Sales Tax y nexo económico. En ese caso la LLC puede ser taxada en algunos estados. Te ayudamos a diseñar la estructura correcta en tu asesoría.</p>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">28</div></div>
+</div>
+
+<!-- ==================== PÁG 29 — Los 10 Errores más costosos ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">Guía de Errores</div>
+    <h1 class="page-title">Los 10 Errores más Costosos al Crear tu LLC</h1>
+    <p class="page-subtitle">Aprende de los errores de otros — no los cometas tú</p>
+    <div style="display:flex;flex-direction:column;gap:9px;margin-top:10px;">
+      <div style="background:#fff5f5;border:1px solid #fed7d7;border-left:4px solid var(--red);border-radius:0 8px 8px 0;padding:11px 15px;">
+        <div style="font-size:13px;font-weight:700;color:var(--red);margin-bottom:3px;">Error #1 — No presentar el Form 5472 al IRS</div>
+        <p style="margin:0;">Multa automática de $25,000 USD. Se aplica aunque no hayas tenido ingresos ese año.</p>
+      </div>
+      <div style="background:#fff5f5;border:1px solid #fed7d7;border-left:4px solid var(--red);border-radius:0 8px 8px 0;padding:11px 15px;">
+        <div style="font-size:13px;font-weight:700;color:var(--red);margin-bottom:3px;">Error #2 — Mezclar cuentas personales y empresariales</div>
+        <p style="margin:0;">"Piercing the corporate veil" — pierdes la protección de responsabilidad limitada y tu patrimonio queda expuesto ante demandas.</p>
+      </div>
+      <div style="background:#fff5f5;border:1px solid #fed7d7;border-left:4px solid var(--red);border-radius:0 8px 8px 0;padding:11px 15px;">
+        <div style="font-size:13px;font-weight:700;color:var(--red);margin-bottom:3px;">Error #3 — Elegir el estado equivocado</div>
+        <p style="margin:0;">Registrar en California o Florida siendo no residente puede generar impuestos estatales innecesarios. Wyoming es casi siempre la mejor opción para extranjeros.</p>
+      </div>
+      <div style="background:#fff5f5;border:1px solid #fed7d7;border-left:4px solid var(--red);border-radius:0 8px 8px 0;padding:11px 15px;">
+        <div style="font-size:13px;font-weight:700;color:var(--red);margin-bottom:3px;">Error #4 — No tener Agente Registrado</div>
+        <p style="margin:0;">Obligatorio en todos los estados. Sin agente registrado activo, el estado puede disolver tu LLC automáticamente.</p>
+      </div>
+      <div style="background:#fff5f5;border:1px solid #fed7d7;border-left:4px solid var(--red);border-radius:0 8px 8px 0;padding:11px 15px;">
+        <div style="font-size:13px;font-weight:700;color:var(--red);margin-bottom:3px;">Error #5 — Abrir cuenta bancaria antes del EIN</div>
+        <p style="margin:0;">Ningún banco americano abre cuenta empresarial sin EIN. Orden correcto siempre: LLC → EIN → Cuenta bancaria.</p>
+      </div>
+      <div style="background:#fff5f5;border:1px solid #fed7d7;border-left:4px solid var(--red);border-radius:0 8px 8px 0;padding:11px 15px;">
+        <div style="font-size:13px;font-weight:700;color:var(--red);margin-bottom:3px;">Error #6 — No renovar la LLC anualmente</div>
+        <p style="margin:0;">Wyoming cobra $60/año. Si no la pagas, el estado disuelve tu LLC — pierdes cuenta bancaria, Stripe y crédito empresarial.</p>
+      </div>
+      <div style="background:#fff5f5;border:1px solid #fed7d7;border-left:4px solid var(--red);border-radius:0 8px 8px 0;padding:11px 15px;">
+        <div style="font-size:13px;font-weight:700;color:var(--red);margin-bottom:3px;">Error #7 — Usar Stripe personal (no empresarial)</div>
+        <p style="margin:0;">Stripe personal tiene restricciones severas para no residentes. Siempre usa Stripe con tu LLC — es la única forma de tener cuenta estable.</p>
+      </div>
+      <div style="background:#fff5f5;border:1px solid #fed7d7;border-left:4px solid var(--red);border-radius:0 8px 8px 0;padding:11px 15px;">
+        <div style="font-size:13px;font-weight:700;color:var(--red);margin-bottom:3px;">Error #8 — No documentar los gastos del negocio</div>
+        <p style="margin:0;">Gastos sin documentación = no existen ante el IRS. Guarda todos los recibos digitalmente desde el día 1 (QuickBooks, Wave o Google Drive).</p>
+      </div>
+      <div style="background:#fff5f5;border:1px solid #fed7d7;border-left:4px solid var(--red);border-radius:0 8px 8px 0;padding:11px 15px;">
+        <div style="font-size:13px;font-weight:700;color:var(--red);margin-bottom:3px;">Error #9 — Elegir LLC taxada cuando calificas para no taxada</div>
+        <p style="margin:0;">Por desconocimiento muchos pagan impuestos innecesarios. Si eres no residente y operas desde fuera de USA, la LLC No Taxada es tu estructura correcta.</p>
+      </div>
+      <div style="background:#fff5f5;border:1px solid #fed7d7;border-left:4px solid var(--red);border-radius:0 8px 8px 0;padding:11px 15px;">
+        <div style="font-size:13px;font-weight:700;color:var(--red);margin-bottom:3px;">Error #10 — No buscar asesoría especializada</div>
+        <p style="margin:0;">Google tiene información general; tu situación es específica. Un error en la estructura puede costarte miles de dólares. Nuestra asesoría 1:1 gratuita evita los 10 errores anteriores.</p>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">29</div></div>
+</div>
+
+<!-- ==================== PÁG 30 — Mapa mental del sistema ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">Visión General</div>
+    <h1 class="page-title">El Sistema Completo: Tu Mapa Mental</h1>
+    <p class="page-subtitle">Todo conectado — visualiza cómo funciona tu empresa en USA de principio a fin</p>
+    <div style="background:var(--navy);border-radius:14px;padding:24px 26px;color:white;margin:14px 0;">
+      <div style="text-align:center;margin-bottom:20px;">
+        <div style="display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;font-size:15px;padding:10px 28px;border-radius:50px;letter-spacing:0.3px;">TU LLC EN USA — SISTEMA COMPLETO</div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;">
+        <div style="background:rgba(255,255,255,0.06);border-radius:10px;padding:16px;border-top:3px solid var(--gold);">
+          <div style="font-size:22px;text-align:center;margin-bottom:8px;">🏛️</div>
+          <div style="font-size:12px;font-weight:700;color:var(--gold);text-align:center;margin-bottom:8px;text-transform:uppercase;letter-spacing:0.5px;">Estructura</div>
+          <div style="font-size:11px;color:rgba(255,255,255,0.7);line-height:1.6;">LLC Wyoming (no residente)<br>o C-Corp Delaware (startup)<br>Agente Registrado activo<br>Operating Agreement</div>
+        </div>
+        <div style="background:rgba(255,255,255,0.06);border-radius:10px;padding:16px;border-top:3px solid var(--gold);">
+          <div style="font-size:22px;text-align:center;margin-bottom:8px;">📄</div>
+          <div style="font-size:12px;font-weight:700;color:var(--gold);text-align:center;margin-bottom:8px;text-transform:uppercase;letter-spacing:0.5px;">Fiscal</div>
+          <div style="font-size:11px;color:rgba(255,255,255,0.7);line-height:1.6;">EIN (gratis IRS)<br>0% impuesto federal<br>Form 5472 anual<br>CPA especializado</div>
+        </div>
+        <div style="background:rgba(255,255,255,0.06);border-radius:10px;padding:16px;border-top:3px solid var(--gold);">
+          <div style="font-size:22px;text-align:center;margin-bottom:8px;">🏦</div>
+          <div style="font-size:12px;font-weight:700;color:var(--gold);text-align:center;margin-bottom:8px;text-transform:uppercase;letter-spacing:0.5px;">Banca</div>
+          <div style="font-size:11px;color:rgba(255,255,255,0.7);line-height:1.6;">Mercury (cuenta principal)<br>Zelle integrado<br>Tarjeta débito Visa<br>$0 comisiones</div>
+        </div>
+        <div style="background:rgba(255,255,255,0.06);border-radius:10px;padding:16px;border-top:3px solid #60a5fa;">
+          <div style="font-size:22px;text-align:center;margin-bottom:8px;">💳</div>
+          <div style="font-size:12px;font-weight:700;color:#60a5fa;text-align:center;margin-bottom:8px;text-transform:uppercase;letter-spacing:0.5px;">Cobros</div>
+          <div style="font-size:11px;color:rgba(255,255,255,0.7);line-height:1.6;">Stripe (tarjetas globales)<br>PayPal Business<br>Wise (conversión)<br>ACH / Wire / Zelle</div>
+        </div>
+        <div style="background:rgba(255,255,255,0.06);border-radius:10px;padding:16px;border-top:3px solid #60a5fa;">
+          <div style="font-size:22px;text-align:center;margin-bottom:8px;">📈</div>
+          <div style="font-size:12px;font-weight:700;color:#60a5fa;text-align:center;margin-bottom:8px;text-transform:uppercase;letter-spacing:0.5px;">Crédito</div>
+          <div style="font-size:11px;color:rgba(255,255,255,0.7);line-height:1.6;">DUNS Number (D&amp;B)<br>Net 30 vendors<br>Brex / Ramp sin SSN<br>Paydex 80+ en 6 meses</div>
+        </div>
+        <div style="background:rgba(255,255,255,0.06);border-radius:10px;padding:16px;border-top:3px solid #60a5fa;">
+          <div style="font-size:22px;text-align:center;margin-bottom:8px;">🛒</div>
+          <div style="font-size:12px;font-weight:700;color:#60a5fa;text-align:center;margin-bottom:8px;text-transform:uppercase;letter-spacing:0.5px;">Ventas</div>
+          <div style="font-size:11px;color:rgba(255,255,255,0.7);line-height:1.6;">Amazon FBA<br>Shopify + Stripe<br>Kajabi / Hotmart<br>Upwork / Fiverr</div>
+        </div>
+      </div>
+      <div style="margin-top:16px;background:rgba(245,166,35,0.1);border:1px solid rgba(245,166,35,0.3);border-radius:8px;padding:12px 16px;text-align:center;font-size:12px;color:rgba(255,255,255,0.8);">
+        Todo esto respaldado por: <strong style="color:var(--gold);">Contabilidad (Wave/QuickBooks) + CPA + Contratos + Annual Report puntual</strong>
+      </div>
+    </div>
+    <div class="success-box">✅ <strong>El flujo de dinero:</strong> Cliente paga (Stripe/Zelle/Wire) → Mercury recibe USD → Wise convierte lo necesario → Tu banco local recibe en moneda local. Simple, legal y eficiente.</div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">30</div></div>
+</div>
+
+<!-- ==================== PÁG 31 — Real Estate con LLC ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">Casos Avanzados</div>
+    <h1 class="page-title">Invertir en Real Estate en USA con LLC</h1>
+    <p class="page-subtitle">Cómo proteger tus propiedades americanas con la estructura correcta</p>
+    <p>El mercado inmobiliario americano es uno de los más accesibles del mundo para extranjeros. Con la estructura LLC correcta, puedes invertir en propiedades en Florida, Texas y otros estados con máxima protección legal y privacidad.</p>
+    <h2 class="sec-title">¿Por qué usar una LLC para Real Estate?</h2>
+    <div class="two-col">
+      <div class="card"><h4>🛡️ Protección de activos</h4><p>Si un inquilino te demanda, solo puede atacar los activos dentro de esa LLC — no tus otras propiedades ni bienes personales.</p></div>
+      <div class="card"><h4>🔒 Privacidad total</h4><p>Con LLC en Wyoming como holding, tu nombre no aparece en registros públicos de propiedades. Máxima discreción.</p></div>
+      <div class="card"><h4>💰 Beneficios fiscales</h4><p>Deduce mantenimiento, seguros, hipoteca, depreciación, viajes de inspección y honorarios de administración.</p></div>
+      <div class="card"><h4>📦 Escalabilidad</h4><p>Una LLC por propiedad te permite crecer sin riesgo. Si una falla, las demás están protegidas.</p></div>
+    </div>
+    <h2 class="sec-title">Estructura Recomendada para Real Estate</h2>
+    <div style="background:var(--navy);border-radius:12px;padding:18px 20px;margin:12px 0;color:white;">
+      <div style="text-align:center;margin-bottom:14px;">
+        <div style="display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;padding:6px 18px;border-radius:50px;font-size:12px;">LLC HOLDING — Wyoming (tu nombre no aparece)</div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;">
+        <div style="background:rgba(255,255,255,0.07);border-radius:8px;padding:12px;text-align:center;">
+          <div style="font-size:12px;font-weight:700;color:var(--gold);">LLC Florida #1</div>
+          <div style="font-size:10px;color:rgba(255,255,255,0.6);margin-top:4px;">Propiedad Miami<br>Airbnb / Long-term</div>
+        </div>
+        <div style="background:rgba(255,255,255,0.07);border-radius:8px;padding:12px;text-align:center;">
+          <div style="font-size:12px;font-weight:700;color:var(--gold);">LLC Florida #2</div>
+          <div style="font-size:10px;color:rgba(255,255,255,0.6);margin-top:4px;">Propiedad Orlando<br>Alquiler turístico</div>
+        </div>
+        <div style="background:rgba(255,255,255,0.07);border-radius:8px;padding:12px;text-align:center;">
+          <div style="font-size:12px;font-weight:700;color:var(--gold);">LLC Texas</div>
+          <div style="font-size:10px;color:rgba(255,255,255,0.6);margin-top:4px;">Propiedad Houston<br>Alquiler a largo plazo</div>
+        </div>
+      </div>
+      <div style="margin-top:10px;font-size:11px;color:rgba(255,255,255,0.5);text-align:center;">Cada propiedad en su LLC. La holding Wyoming las une con privacidad total.</div>
+    </div>
+    <div class="tip-box"><strong>🏠 Tip para colombianos y venezolanos:</strong> Florida es el estado preferido — comunidad latina grande, mercado turístico fuerte y sin impuesto estatal sobre ingresos. Miami-Dade, Broward y Orlando son los mercados más activos.</div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">31</div></div>
+</div>
+
+<!-- ==================== PÁG 32 — Amazon FBA paso a paso ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">Casos Avanzados</div>
+    <h1 class="page-title">Amazon FBA con tu LLC: De Cero a Vender</h1>
+    <p class="page-subtitle">El roadmap completo para vender en Amazon USA desde Latinoamérica</p>
+    <div class="step-grid">
+      <div class="step-item"><div class="step-num">1</div><div class="step-content"><h4>Crea tu LLC en Delaware</h4><p>Delaware tiene mejor reconocimiento en el ecosistema Amazon para marcas que buscan escalar. Tiempo: 7 días.</p></div></div>
+      <div class="step-item"><div class="step-num">2</div><div class="step-content"><h4>Abre cuenta Mercury + obtén EIN</h4><p>Amazon requiere cuenta bancaria americana para los depósitos quincenales. Mercury es el más aceptado por la plataforma.</p></div></div>
+      <div class="step-item"><div class="step-num">3</div><div class="step-content"><h4>Regístrate en Amazon Seller Central</h4><p>En sellercentral.amazon.com — elige "Professional" ($39.99/mes). Usa el nombre y EIN de tu LLC. Verifica con pasaporte.</p></div></div>
+      <div class="step-item"><div class="step-num">4</div><div class="step-content"><h4>Registra tu marca (Brand Registry)</h4><p>Con marca en proceso o registrada en USPTO, accedes al Brand Registry — protección contra piratas y acceso a A+ Content.</p></div></div>
+      <div class="step-item"><div class="step-num">5</div><div class="step-content"><h4>Encuentra tu producto (Product Research)</h4><p>Herramientas: Jungle Scout, Helium 10. Busca productos con demanda probada, baja competencia y margen mayor al 30%.</p></div></div>
+      <div class="step-item"><div class="step-num">6</div><div class="step-content"><h4>Sourcing y envío al warehouse de Amazon</h4><p>Proveedores en Alibaba.com. Inspecciona calidad. Usa freight forwarder con experiencia FBA para el envío al almacén.</p></div></div>
+    </div>
+    <div class="two-col" style="margin-top:12px;">
+      <div class="card" style="background:#fff8f0;border-color:#fde68a;">
+        <h4>📦 Inversión inicial típica</h4>
+        <p>Producto: $3–8 · Envío Alibaba→USA: $2–4 · FBA fees: $3–5 · PPC inicial: $300–500/mes · <strong>Total lanzamiento: $2,000–5,000</strong></p>
+      </div>
+      <div class="card" style="background:#f0fdf4;border-color:#bbf7d0;">
+        <h4>💰 Ingresos típicos — Mes 6</h4>
+        <p>Ventas brutas: $5,000–15,000 · Margen neto: 20–35% · Ganancia: $1,000–5,000/mes · <strong>Año 1: $20,000–87,000</strong></p>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">32</div></div>
+</div>
+
+<!-- ==================== PÁG 33 — Agencias Digitales ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">Casos Avanzados</div>
+    <h1 class="page-title">Agencias Digitales: Escala tu Negocio con una LLC</h1>
+    <p class="page-subtitle">De cobrar en pesos a facturar en dólares — el salto que cambia todo</p>
+    <div class="quote-box">"Cobraba $500 USD a clientes locales. Con mi LLC en Wyoming posicionándome como empresa americana, mis proyectos mínimos hoy son $3,000 USD." <div class="author">— Daniela R., Medellín, Colombia</div></div>
+    <h2 class="sec-title">Por qué una LLC Multiplica el Valor de tu Agencia</h2>
+    <table>
+      <thead><tr><th>Aspecto</th><th>Sin LLC</th><th>Con LLC en USA</th></tr></thead>
+      <tbody>
+        <tr><td>Percepción del cliente</td><td>Freelancer local</td><td><strong>Empresa americana profesional</strong></td></tr>
+        <tr><td>Tarifa promedio</td><td>$500–1,000/mes</td><td><strong>$2,000–8,000/mes</strong></td></tr>
+        <tr><td>Clientes accesibles</td><td>Solo mercado local</td><td><strong>USA, Europa, Canadá, LATAM</strong></td></tr>
+        <tr><td>Métodos de cobro</td><td>Transferencia local</td><td><strong>Stripe, Wire, Zelle, ACH</strong></td></tr>
+        <tr class="gold-row"><td><strong>Crecimiento</strong></td><td>Limitado</td><td><strong>Ilimitado — mercado global</strong></td></tr>
+      </tbody>
+    </table>
+    <h2 class="sec-title">Servicios Digitales con Mayor Demanda en USA (2026)</h2>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0;">
+      <div style="background:var(--navy);border-radius:8px;padding:14px;text-align:center;color:white;">
+        <div style="font-size:20px;margin-bottom:6px;">🎯</div>
+        <div style="font-size:12px;font-weight:700;color:var(--gold);">Paid Ads</div>
+        <div style="font-size:11px;color:rgba(255,255,255,0.6);margin-top:4px;">$1,500–5,000/mes por cliente</div>
+      </div>
+      <div style="background:var(--navy);border-radius:8px;padding:14px;text-align:center;color:white;">
+        <div style="font-size:20px;margin-bottom:6px;">🎨</div>
+        <div style="font-size:12px;font-weight:700;color:var(--gold);">Diseño Web / UX</div>
+        <div style="font-size:11px;color:rgba(255,255,255,0.6);margin-top:4px;">$3,000–15,000 por proyecto</div>
+      </div>
+      <div style="background:var(--navy);border-radius:8px;padding:14px;text-align:center;color:white;">
+        <div style="font-size:20px;margin-bottom:6px;">✍️</div>
+        <div style="font-size:12px;font-weight:700;color:var(--gold);">SEO / Contenido</div>
+        <div style="font-size:11px;color:rgba(255,255,255,0.6);margin-top:4px;">$1,000–4,000/mes</div>
+      </div>
+      <div style="background:var(--navy);border-radius:8px;padding:14px;text-align:center;color:white;">
+        <div style="font-size:20px;margin-bottom:6px;">💻</div>
+        <div style="font-size:12px;font-weight:700;color:var(--gold);">Desarrollo</div>
+        <div style="font-size:11px;color:rgba(255,255,255,0.6);margin-top:4px;">$5,000–50,000 por proyecto</div>
+      </div>
+      <div style="background:var(--navy);border-radius:8px;padding:14px;text-align:center;color:white;">
+        <div style="font-size:20px;margin-bottom:6px;">📱</div>
+        <div style="font-size:12px;font-weight:700;color:var(--gold);">Social Media</div>
+        <div style="font-size:11px;color:rgba(255,255,255,0.6);margin-top:4px;">$800–3,000/mes</div>
+      </div>
+      <div style="background:var(--navy);border-radius:8px;padding:14px;text-align:center;color:white;">
+        <div style="font-size:20px;margin-bottom:6px;">🤖</div>
+        <div style="font-size:12px;font-weight:700;color:var(--gold);">AI Automation</div>
+        <div style="font-size:11px;color:rgba(255,255,255,0.6);margin-top:4px;">$2,000–10,000/proyecto</div>
+      </div>
+    </div>
+    <div class="success-box">✅ <strong>Fórmula ganadora:</strong> LLC Wyoming + Stripe + Mercury + propuesta en inglés + LinkedIn optimizado = acceso a clientes americanos que pagan 3–5x más que el mercado local.</div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">33</div></div>
+</div>
+
+<!-- ==================== PÁG 34 — Infoproductos ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">Casos Avanzados</div>
+    <h1 class="page-title">Infoproductos y Cursos Online con tu LLC</h1>
+    <p class="page-subtitle">Vende cursos, ebooks y membresías a clientes globales</p>
+    <p>El mercado de e-learning en USA supera los $50 billones anuales. Con una LLC y Stripe activo, puedes vender tus productos digitales a clientes de todo el mundo sin fricción ni rechazos.</p>
+    <h2 class="sec-title">Plataformas de Infoproductos — Comparativa</h2>
+    <table>
+      <thead><tr><th>Plataforma</th><th>Mejor para</th><th>Costo</th><th>LLC extranjera</th></tr></thead>
+      <tbody>
+        <tr class="gold-row"><td><strong>Kajabi</strong></td><td>Cursos premium en inglés</td><td>$149–$399/mes (sin % por venta)</td><td>✅ Sí</td></tr>
+        <tr><td>Teachable</td><td>Cursos accesibles, fácil de usar</td><td>$39–$119/mes + 0–5%</td><td>✅ Sí</td></tr>
+        <tr><td>Hotmart</td><td>Mercado hispano y portugués</td><td>9.9% + $0.50 por venta</td><td>✅ Sí (con LLC)</td></tr>
+        <tr class="gold-row"><td><strong>ThriveCart</strong></td><td>Carrito de alta conversión + upsells</td><td>$495 pago único (sin % nunca)</td><td>✅ Sí</td></tr>
+        <tr><td>Gumroad</td><td>Ebooks, templates, recursos digitales</td><td>10%</td><td>✅ Sí</td></tr>
+        <tr><td>Podia</td><td>Todo en uno: cursos + membresías</td><td>$33–$89/mes</td><td>✅ Sí</td></tr>
+      </tbody>
+    </table>
+    <h2 class="sec-title">El Stack Técnico Perfecto para Infoproductos</h2>
+    <div style="background:var(--navy);border-radius:12px;padding:18px 20px;color:white;margin:14px 0;">
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,0.1);">
+        <div style="background:var(--navy);padding:14px;text-align:center;">
+          <div style="color:var(--gold);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;">CREA</div>
+          <div style="font-size:20px;margin:6px 0;">🎓</div>
+          <div style="font-size:11px;color:rgba(255,255,255,0.7);">Kajabi o Teachable</div>
+        </div>
+        <div style="background:var(--navy);padding:14px;text-align:center;">
+          <div style="color:var(--gold);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;">VENDE</div>
+          <div style="font-size:20px;margin:6px 0;">🛒</div>
+          <div style="font-size:11px;color:rgba(255,255,255,0.7);">ThriveCart + Stripe</div>
+        </div>
+        <div style="background:var(--navy);padding:14px;text-align:center;">
+          <div style="color:var(--gold);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;">COBRA</div>
+          <div style="font-size:20px;margin:6px 0;">💳</div>
+          <div style="font-size:11px;color:rgba(255,255,255,0.7);">Stripe → Mercury</div>
+        </div>
+        <div style="background:var(--navy);padding:14px;text-align:center;">
+          <div style="color:var(--gold);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;">GUARDA</div>
+          <div style="font-size:20px;margin:6px 0;">🏦</div>
+          <div style="font-size:11px;color:rgba(255,255,255,0.7);">Mercury (USD)</div>
+        </div>
+      </div>
+    </div>
+    <div class="tip-box"><strong>💡 Estrategia de precios:</strong> En el mercado americano los cursos de nicho profesional se venden entre $297–$2,997 USD. El mismo curso que vendes a $97 en LATAM puede venderse a $997 en USA. Tu LLC legitima ese precio premium.</div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">34</div></div>
+</div>
+
+<!-- ==================== PÁG 35 — Startups y C-Corp ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">Casos Avanzados</div>
+    <h1 class="page-title">Startups: C-Corp Delaware y Capital de Riesgo</h1>
+    <p class="page-subtitle">Si buscas inversión de VCs, la C-Corp en Delaware es tu única opción</p>
+    <h2 class="sec-title">¿Por qué los VCs exigen C-Corp en Delaware?</h2>
+    <div style="display:flex;flex-direction:column;gap:10px;margin:14px 0;">
+      <div style="display:flex;gap:12px;align-items:flex-start;background:var(--light);padding:12px 16px;border-radius:8px;">
+        <div style="font-size:20px;">⚖️</div>
+        <div><strong style="font-size:13px;color:var(--navy);">Marco legal predecible</strong><p>Delaware tiene la Corte de Cancillería más especializada en corporate law del país. Los VCs confían en ella para resolver disputas.</p></div>
+      </div>
+      <div style="display:flex;gap:12px;align-items:flex-start;background:var(--light);padding:12px 16px;border-radius:8px;">
+        <div style="font-size:20px;">📊</div>
+        <div><strong style="font-size:13px;color:var(--navy);">Clases de acciones múltiples</strong><p>Acciones comunes (founders/empleados) y preferidas (inversores) — estructura estándar para rondas seed, Series A, B, C.</p></div>
+      </div>
+      <div style="display:flex;gap:12px;align-items:flex-start;background:var(--light);padding:12px 16px;border-radius:8px;">
+        <div style="font-size:20px;">🤝</div>
+        <div><strong style="font-size:13px;color:var(--navy);">SAFEs y Convertible Notes</strong><p>Instrumentos de inversión estándar en Silicon Valley. Los VCs y angels usan YC SAFE — diseñados específicamente para C-Corps.</p></div>
+      </div>
+      <div style="display:flex;gap:12px;align-items:flex-start;background:var(--light);padding:12px 16px;border-radius:8px;">
+        <div style="font-size:20px;">👥</div>
+        <div><strong style="font-size:13px;color:var(--navy);">Stock Options para empleados (ESOP)</strong><p>Atrae talento tech con opciones sobre acciones. Solo posible con C-Corp — diferencial competitivo enorme.</p></div>
+      </div>
+    </div>
+    <h2 class="sec-title">Ruta para Startups Latinoamericanas</h2>
+    <table>
+      <thead><tr><th>Etapa</th><th>Acción</th><th>Herramienta</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Pre-seed</strong></td><td>C-Corp Delaware + LLC operativa en tu país</td><td>Stripe Atlas o abogado</td></tr>
+        <tr><td><strong>Seed ($100K–$1M)</strong></td><td>SAFE Note con inversores ángeles</td><td>YC SAFE template (gratis)</td></tr>
+        <tr><td><strong>Series A ($1M+)</strong></td><td>Priced round con VCs — acciones preferidas</td><td>Abogado corporate especializado</td></tr>
+        <tr class="gold-row"><td><strong>Aceleradoras</strong></td><td>Y Combinator, Techstars, 500 Startups</td><td>Todas exigen C-Corp Delaware</td></tr>
+      </tbody>
+    </table>
+    <div class="tip-box"><strong>💡 Stripe Atlas:</strong> Crea tu C-Corp Delaware + cuenta bancaria + Stripe en un solo proceso por $500 USD. Ideal para startups que quieren moverse rápido y no quieren lidiar con el papeleo por separado.</div>
+    <div class="warn-box"><strong>⚠️ Nota:</strong> La C-Corp paga 21% de impuesto corporativo federal en USA más posible doble tributación al distribuir dividendos. Para negocios que no buscan inversión VC, la LLC No Taxada sigue siendo la mejor opción.</div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">35</div></div>
+</div>
+
+<!-- ==================== PÁG 36 — Sales Tax y Nexo ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">Guía Técnica — Fiscal</div>
+    <h1 class="page-title">Sales Tax: Cuándo Aplica y Cómo Manejarlo</h1>
+    <p class="page-subtitle">El "IVA" americano — diferente en cada estado y no siempre obligatorio</p>
+    <p>El Sales Tax varía por estado e incluso por ciudad. Para la mayoría de negocios digitales de no residentes, <strong>no aplica Sales Tax</strong>. Aquí aprenderás exactamente cuándo sí aplica.</p>
+    <h2 class="sec-title">¿Cuándo debes cobrar Sales Tax?</h2>
+    <table>
+      <thead><tr><th>Tipo de negocio</th><th>¿Aplica Sales Tax?</th><th>Notas</th></tr></thead>
+      <tbody>
+        <tr class="gold-row"><td><strong>Servicios digitales / Consulting</strong></td><td><strong>❌ Generalmente NO</strong></td><td>Mayoría de estados eximen servicios</td></tr>
+        <tr class="gold-row"><td><strong>Cursos online / Ebooks</strong></td><td><strong>❌ / ⚡ Depende</strong></td><td>~15 estados gravan productos digitales</td></tr>
+        <tr><td>Productos físicos (Amazon FBA)</td><td>✅ SÍ</td><td>Amazon gestiona el Sales Tax automáticamente</td></tr>
+        <tr><td>Software (SaaS)</td><td>⚡ Depende</td><td>Varía mucho por estado</td></tr>
+        <tr><td>Dropshipping</td><td>✅ SÍ en estados con nexo</td><td>Requiere registro estatal</td></tr>
+      </tbody>
+    </table>
+    <h2 class="sec-title">El Concepto de "Nexo" — Clave para Entender</h2>
+    <div class="two-col">
+      <div class="card">
+        <h4>📍 Nexo Físico</h4>
+        <p>Tienes empleados, oficina, almacén o presencia física en un estado. Debes registrarte para Sales Tax en ese estado sin importar el volumen de ventas.</p>
+      </div>
+      <div class="card">
+        <h4>💻 Nexo Económico</h4>
+        <p>Vendes más de $100,000 anuales o +200 transacciones en un estado. Aplica en la mayoría de estados desde <em>South Dakota v. Wayfair</em> (2018).</p>
+      </div>
+    </div>
+    <h2 class="sec-title">Herramientas para Gestionar Sales Tax</h2>
+    <table>
+      <thead><tr><th>Herramienta</th><th>Qué hace</th><th>Precio</th></tr></thead>
+      <tbody>
+        <tr class="gold-row"><td><strong>TaxJar</strong></td><td>Calcula, reporta y archiva Sales Tax automáticamente</td><td>Desde $19/mes</td></tr>
+        <tr><td>Avalara</td><td>Solución enterprise para Sales Tax multi-estado</td><td>Personalizado</td></tr>
+        <tr><td>Stripe Tax</td><td>Integrado en Stripe — calcula impuestos automáticamente</td><td>0.5% por transacción</td></tr>
+      </tbody>
+    </table>
+    <div class="success-box">✅ <strong>Regla práctica:</strong> Si vendes servicios digitales o cursos online sin nexo físico en USA, en la mayoría de casos <strong>no necesitas cobrar Sales Tax</strong>. Para Amazon FBA, Amazon lo gestiona automáticamente. Confirma tu situación con tu CPA.</div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">36</div></div>
+</div>
+
+<!-- ==================== PÁG 37 — Contratos y Corporate Veil ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">Protección Legal</div>
+    <h1 class="page-title">Contratos y Protección Legal para tu LLC</h1>
+    <p class="page-subtitle">Opera con seguridad — documentos esenciales para blindar tu negocio</p>
+    <h2 class="sec-title">Documentos Esenciales de tu LLC</h2>
+    <table>
+      <thead><tr><th>Documento</th><th>Para qué sirve</th><th>¿Obligatorio?</th></tr></thead>
+      <tbody>
+        <tr class="gold-row"><td><strong>Articles of Organization</strong></td><td>Registro oficial de la LLC ante el estado</td><td>✅ Para existir legalmente</td></tr>
+        <tr class="gold-row"><td><strong>Operating Agreement</strong></td><td>Define reglas internas, propiedad y decisiones</td><td>✅ Para abrir cuentas bancarias</td></tr>
+        <tr><td>EIN Confirmation (CP 575)</td><td>Carta del IRS que confirma tu número fiscal</td><td>✅ Para Stripe y bancos</td></tr>
+        <tr><td>Annual Report / Renovación</td><td>Mantiene tu LLC en buen estado ante el estado</td><td>✅ Cada año — nunca saltárselo</td></tr>
+        <tr><td>Contrato con clientes</td><td>Define alcance, pago, PI y disputas</td><td>⚡ Muy recomendado</td></tr>
+        <tr><td>NDA</td><td>Protege información confidencial con socios</td><td>⚡ Recomendado</td></tr>
+      </tbody>
+    </table>
+    <h2 class="sec-title">Cómo Mantener el "Corporate Veil" Intacto</h2>
+    <div style="display:flex;flex-direction:column;gap:8px;margin:12px 0;">
+      <div style="display:flex;gap:10px;align-items:flex-start;padding:10px 14px;background:var(--light);border-radius:8px;">
+        <div style="color:var(--green);font-weight:700;flex-shrink:0;">✅</div>
+        <div style="font-size:12.5px;color:#333;"><strong>Cuenta bancaria separada:</strong> Nunca uses la cuenta de la LLC para gastos personales ni viceversa. Este es el error más común y más costoso.</div>
+      </div>
+      <div style="display:flex;gap:10px;align-items:flex-start;padding:10px 14px;background:var(--light);border-radius:8px;">
+        <div style="color:var(--green);font-weight:700;flex-shrink:0;">✅</div>
+        <div style="font-size:12.5px;color:#333;"><strong>Distribuciones formales:</strong> Cuando retiras dinero para ti, regístralo como "Member Distribution" en tu contabilidad Wave o QuickBooks.</div>
+      </div>
+      <div style="display:flex;gap:10px;align-items:flex-start;padding:10px 14px;background:var(--light);border-radius:8px;">
+        <div style="color:var(--green);font-weight:700;flex-shrink:0;">✅</div>
+        <div style="font-size:12.5px;color:#333;"><strong>Contabilidad actualizada:</strong> Un libro contable limpio es tu mejor defensa en auditorías. Dedica 2 horas al mes a categorizar movimientos.</div>
+      </div>
+      <div style="display:flex;gap:10px;align-items:flex-start;padding:10px 14px;background:var(--light);border-radius:8px;">
+        <div style="color:var(--green);font-weight:700;flex-shrink:0;">✅</div>
+        <div style="font-size:12.5px;color:#333;"><strong>Factura siempre con la LLC:</strong> Todas las facturas, contratos y comunicaciones con clientes deben ser a nombre de la empresa.</div>
+      </div>
+      <div style="display:flex;gap:10px;align-items:flex-start;padding:10px 14px;background:#fff5f5;border-radius:8px;border:1px solid #fed7d7;">
+        <div style="color:var(--red);font-weight:700;flex-shrink:0;">❌</div>
+        <div style="font-size:12.5px;color:#742a2a;"><strong>NUNCA:</strong> Mezclar cuentas, pagar gastos personales desde la empresa, prestar dinero de la LLC sin documentación o usar la tarjeta de empresa para compras personales.</div>
+      </div>
+    </div>
+    <div class="tip-box">💡 <strong>Herramientas de contratos:</strong> Bonsai, HelloSign, PandaDoc — crean y firman contratos digitales en minutos. Los clientes americanos esperan contratos formales antes de trabajar contigo. Proyectan profesionalismo.</div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">37</div></div>
+</div>
+
+<!-- ==================== PÁG 38 — Contabilidad y bookkeeping ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">Gestión Financiera</div>
+    <h1 class="page-title">Contabilidad y Bookkeeping para tu LLC</h1>
+    <p class="page-subtitle">Lleva tus números en orden desde el día 1 — sin ser contador</p>
+    <p>Con las herramientas correctas, puedes tener tus finanzas ordenadas en menos de 2 horas al mes. Aquí está todo lo que necesitas.</p>
+    <h2 class="sec-title">Las 3 Herramientas de Contabilidad más Usadas</h2>
+    <table>
+      <thead><tr><th>Herramienta</th><th>Precio</th><th>Mejor para</th><th>Integra con</th></tr></thead>
+      <tbody>
+        <tr class="gold-row"><td><strong>Wave (gratis)</strong></td><td>$0</td><td>LLCs pequeñas · freelancers · agencias</td><td>Mercury · Stripe · PayPal</td></tr>
+        <tr><td>QuickBooks Online</td><td>$30–90/mes</td><td>LLCs con varios ingresos y gastos</td><td>Mercury · Stripe · Amazon</td></tr>
+        <tr><td>Xero</td><td>$15–78/mes</td><td>LLCs con equipo · facturación avanzada</td><td>Stripe · Wise · 700+ apps</td></tr>
+      </tbody>
+    </table>
+    <h2 class="sec-title">Lo que Debes Registrar Mensualmente</h2>
+    <div class="two-col">
+      <div>
+        <h3 class="sub-title">📥 Ingresos (todos)</h3>
+        <ul class="checklist">
+          <li>Pagos recibidos por Stripe</li>
+          <li>Transferencias de Wise / Payoneer</li>
+          <li>Pagos por ACH / Wire Transfer</li>
+          <li>Pagos por Zelle empresarial</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="sub-title">📤 Gastos Deducibles</h3>
+        <ul class="checklist">
+          <li>Software: Stripe fees, Zoom, Adobe, Notion</li>
+          <li>Publicidad: Facebook Ads, Google Ads</li>
+          <li>Honorarios CPA y agente registrado</li>
+          <li>Equipos: computador, cámara, monitor</li>
+        </ul>
+      </div>
+    </div>
+    <h2 class="sec-title">Calendario Fiscal — Fechas Clave Anuales</h2>
+    <table>
+      <thead><tr><th>Fecha</th><th>Obligación</th><th>Multa por incumplir</th></tr></thead>
+      <tbody>
+        <tr><td><strong>15 de marzo</strong></td><td>Form 1065 (LLC con socios)</td><td>$220/mes/socio</td></tr>
+        <tr class="gold-row"><td><strong>15 de abril</strong></td><td>Form 5472 + 1120 (LLC single-member extranjero)</td><td><strong>$25,000</strong></td></tr>
+        <tr><td><strong>15 de junio</strong></td><td>Form 1120-F (C-Corps extranjeras)</td><td>Variable</td></tr>
+        <tr><td><strong>Fecha de aniversario</strong></td><td>Annual Report + renovación LLC</td><td>Disolución de la LLC</td></tr>
+      </tbody>
+    </table>
+    <div class="success-box">✅ <strong>Sistema recomendado:</strong> Mercury + Wave (gratis) desde el mes 1. Conecta ambas cuentas. Categoriza cada transacción en tiempo real. Al año, exporta el reporte y dáselo a tu CPA. Costo total anual: $200–400 USD.</div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">38</div></div>
+</div>
+
+<!-- ==================== PÁG 39 — Plan 30/60/90 días ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">Plan de Acción</div>
+    <h1 class="page-title">Tu Plan de Acción: 30 / 60 / 90 Días</h1>
+    <p class="page-subtitle">De la decisión a la empresa activa — semana por semana</p>
+    <h2 class="sec-title" style="color:var(--gold2);">Días 1–30: Constitución</h2>
+    <div class="step-grid">
+      <div class="step-item">
+        <div class="step-num" style="background:var(--gold);color:var(--navy);">S1</div>
+        <div class="step-content"><h4>Decide y ejecuta</h4><p>Agenda asesoría 1:1 gratuita. Confirma estructura. Elige nombre. Contrata agente registrado.</p></div>
+      </div>
+      <div class="step-item">
+        <div class="step-num" style="background:var(--gold);color:var(--navy);">S2</div>
+        <div class="step-content"><h4>Registra tu LLC</h4><p>Presenta Articles of Organization en sos.wyo.gov ($100). Elabora Operating Agreement.</p></div>
+      </div>
+      <div class="step-item">
+        <div class="step-num" style="background:var(--gold);color:var(--navy);">S3</div>
+        <div class="step-content"><h4>Obtén tu EIN</h4><p>Llama al IRS (+1 267-941-1099) — EIN inmediato. O envía Form SS-4 por fax (4 semanas).</p></div>
+      </div>
+      <div class="step-item">
+        <div class="step-num" style="background:var(--gold);color:var(--navy);">S4</div>
+        <div class="step-content"><h4>Abre Mercury</h4><p>Aplica en mercury.com con LLC + EIN + pasaporte. Aprobación: 3–7 días. Activa Zelle.</p></div>
+      </div>
+    </div>
+    <h2 class="sec-title" style="color:var(--blue);">Días 31–60: Activación de herramientas</h2>
+    <div class="step-grid">
+      <div class="step-item">
+        <div class="step-num" style="background:var(--blue);">S5</div>
+        <div class="step-content"><h4>Activa Stripe</h4><p>Regístrate con LLC + EIN + Mercury. Conecta a Shopify, Kajabi o tu plataforma de venta.</p></div>
+      </div>
+      <div class="step-item">
+        <div class="step-num" style="background:var(--blue);">S6</div>
+        <div class="step-content"><h4>Configura Wise</h4><p>Crea cuenta, activa cuenta USD. Configura el flujo: Mercury → Wise → banco local.</p></div>
+      </div>
+      <div class="step-item">
+        <div class="step-num" style="background:var(--blue);">S7</div>
+        <div class="step-content"><h4>Configura contabilidad</h4><p>Abre Wave (gratis). Conecta Mercury. Categoriza primeros movimientos. Agenda reunión con CPA.</p></div>
+      </div>
+      <div class="step-item">
+        <div class="step-num" style="background:var(--blue);">S8</div>
+        <div class="step-content"><h4>Primera venta en dólares</h4><p>Lanza tu primer servicio/producto con precio en USD. ¡Cobra con Stripe o Zelle tu primer dólar americano!</p></div>
+      </div>
+    </div>
+    <h2 class="sec-title" style="color:var(--green);">Días 61–90: Escalada y Crédito</h2>
+    <div class="two-col">
+      <div class="card" style="background:#f0fdf4;border-color:#bbf7d0;">
+        <h4>📈 Construye crédito</h4>
+        <p>Registra DUNS Number en dnb.com · Abre primeras cuentas Net 30 (Uline, Quill) · Solicita tarjeta Brex · Apunta a Paydex 80+</p>
+      </div>
+      <div class="card" style="background:#f0fdf4;border-color:#bbf7d0;">
+        <h4>🌎 Escala clientes</h4>
+        <p>Actualiza LinkedIn con empresa USA · Sube tarifas 30–50% · Apunta a clientes americanos · Primer cierre a precio premium</p>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">39</div></div>
+</div>
+
+<!-- ==================== PÁG 40 — Glosario ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">Referencia</div>
+    <h1 class="page-title">Glosario: Términos Clave que Debes Conocer</h1>
+    <p class="page-subtitle">El vocabulario esencial del mundo empresarial americano</p>
+    <table>
+      <thead><tr><th>Término</th><th>Significado</th></tr></thead>
+      <tbody>
+        <tr class="gold-row"><td><strong>LLC</strong></td><td>Limited Liability Company — empresa de responsabilidad limitada. La estructura más popular para no residentes latinoamericanos.</td></tr>
+        <tr><td><strong>C-Corp</strong></td><td>C-Corporation — estructura ideal para startups que buscan inversión de venture capital americano.</td></tr>
+        <tr><td><strong>EIN</strong></td><td>Employer Identification Number — número fiscal de la empresa, equivalente al NIT / RUT / RFC.</td></tr>
+        <tr><td><strong>ITIN</strong></td><td>Individual Taxpayer Identification Number — número fiscal para personas naturales no residentes en USA.</td></tr>
+        <tr class="gold-row"><td><strong>Form 5472</strong></td><td>Formulario informativo anual obligatorio para LLC con dueño extranjero. Multa de $25,000 si no se presenta.</td></tr>
+        <tr><td><strong>Pass-through taxation</strong></td><td>Los ingresos de la LLC "pasan" directamente al dueño — la empresa no paga impuestos por separado.</td></tr>
+        <tr><td><strong>Corporate Veil</strong></td><td>La separación legal entre tú y tu empresa. Protege tu patrimonio personal de deudas empresariales.</td></tr>
+        <tr><td><strong>Registered Agent</strong></td><td>Persona o empresa designada para recibir documentos legales del estado en nombre de tu LLC.</td></tr>
+        <tr><td><strong>ACH</strong></td><td>Automated Clearing House — sistema de transferencias electrónicas dentro de USA. Gratis y de 1–3 días.</td></tr>
+        <tr><td><strong>Wire Transfer</strong></td><td>Transferencia bancaria internacional vía SWIFT. Rápida (mismo día) pero con costo ($15–50).</td></tr>
+        <tr><td><strong>Net 30</strong></td><td>Acuerdo de crédito donde pagas 30 días después de recibir el producto. Sirve para construir historial crediticio.</td></tr>
+        <tr><td><strong>Paydex Score</strong></td><td>Puntuación crediticia empresarial de Dun &amp; Bradstreet (0–100). Apunta a 80+ para acceder a líneas de crédito.</td></tr>
+        <tr class="gold-row"><td><strong>DUNS Number</strong></td><td>Número de identificación de D&amp;B — el punto de inicio de tu historial crediticio empresarial en USA. Es gratis.</td></tr>
+        <tr><td><strong>Franchise Tax</strong></td><td>Impuesto estatal por el privilegio de operar. Wyoming: $0. Delaware: $300 para corps / $0 para LLCs.</td></tr>
+        <tr><td><strong>Operating Agreement</strong></td><td>Documento interno de la LLC que define reglas, porcentajes de propiedad y procedimientos operativos.</td></tr>
+        <tr><td><strong>Annual Report</strong></td><td>Renovación anual obligatoria de la LLC ante el estado. Wyoming: $60/año. No renovar = disolución.</td></tr>
+        <tr><td><strong>Sales Tax</strong></td><td>Impuesto sobre ventas en USA — varía por estado. Similar al IVA latinoamericano pero no siempre aplica.</td></tr>
+        <tr><td><strong>Nexo económico</strong></td><td>Conexión suficiente con un estado que obliga a cobrar Sales Tax. Se activa con +$100K en ventas.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">40</div></div>
+</div>
+
+<!-- ==================== PÁG 41 — Checklist maestro ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">Herramienta Final</div>
+    <h1 class="page-title">Checklist Maestro: De Cero a LLC Activa</h1>
+    <p class="page-subtitle">Imprime esta página y marca cada paso — tu guía de ejecución completa</p>
+    <div class="two-col">
+      <div>
+        <h3 class="sub-title">🏛️ Fase 1: Constitución</h3>
+        <ul style="list-style:none;">
+          <li style="display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px dashed #e2e8f0;font-size:12.5px;"><span style="width:18px;height:18px;border:2px solid var(--navy);border-radius:3px;flex-shrink:0;display:inline-block;"></span>Definir nombre de la LLC</li>
+          <li style="display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px dashed #e2e8f0;font-size:12.5px;"><span style="width:18px;height:18px;border:2px solid var(--navy);border-radius:3px;flex-shrink:0;display:inline-block;"></span>Verificar disponibilidad del nombre</li>
+          <li style="display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px dashed #e2e8f0;font-size:12.5px;"><span style="width:18px;height:18px;border:2px solid var(--navy);border-radius:3px;flex-shrink:0;display:inline-block;"></span>Contratar Agente Registrado</li>
+          <li style="display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px dashed #e2e8f0;font-size:12.5px;"><span style="width:18px;height:18px;border:2px solid var(--navy);border-radius:3px;flex-shrink:0;display:inline-block;"></span>Presentar Articles of Organization</li>
+          <li style="display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px dashed #e2e8f0;font-size:12.5px;"><span style="width:18px;height:18px;border:2px solid var(--navy);border-radius:3px;flex-shrink:0;display:inline-block;"></span>Elaborar Operating Agreement</li>
+          <li style="display:flex;align-items:center;gap:10px;padding:6px 0;font-size:12.5px;"><span style="width:18px;height:18px;border:2px solid var(--navy);border-radius:3px;flex-shrink:0;display:inline-block;"></span>Obtener EIN del IRS (gratis)</li>
+        </ul>
+        <h3 class="sub-title" style="margin-top:14px;">🏦 Fase 2: Banca y Pagos</h3>
+        <ul style="list-style:none;">
+          <li style="display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px dashed #e2e8f0;font-size:12.5px;"><span style="width:18px;height:18px;border:2px solid var(--navy);border-radius:3px;flex-shrink:0;display:inline-block;"></span>Abrir cuenta Mercury</li>
+          <li style="display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px dashed #e2e8f0;font-size:12.5px;"><span style="width:18px;height:18px;border:2px solid var(--navy);border-radius:3px;flex-shrink:0;display:inline-block;"></span>Activar Zelle en Mercury</li>
+          <li style="display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px dashed #e2e8f0;font-size:12.5px;"><span style="width:18px;height:18px;border:2px solid var(--navy);border-radius:3px;flex-shrink:0;display:inline-block;"></span>Activar cuenta de Stripe</li>
+          <li style="display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px dashed #e2e8f0;font-size:12.5px;"><span style="width:18px;height:18px;border:2px solid var(--navy);border-radius:3px;flex-shrink:0;display:inline-block;"></span>Crear cuenta Wise (multi-divisa)</li>
+          <li style="display:flex;align-items:center;gap:10px;padding:6px 0;font-size:12.5px;"><span style="width:18px;height:18px;border:2px solid var(--navy);border-radius:3px;flex-shrink:0;display:inline-block;"></span>Configurar Payoneer (si aplica)</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="sub-title">📊 Fase 3: Finanzas</h3>
+        <ul style="list-style:none;">
+          <li style="display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px dashed #e2e8f0;font-size:12.5px;"><span style="width:18px;height:18px;border:2px solid var(--navy);border-radius:3px;flex-shrink:0;display:inline-block;"></span>Configurar Wave o QuickBooks</li>
+          <li style="display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px dashed #e2e8f0;font-size:12.5px;"><span style="width:18px;height:18px;border:2px solid var(--navy);border-radius:3px;flex-shrink:0;display:inline-block;"></span>Contratar CPA americano</li>
+          <li style="display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px dashed #e2e8f0;font-size:12.5px;"><span style="width:18px;height:18px;border:2px solid var(--navy);border-radius:3px;flex-shrink:0;display:inline-block;"></span>Agendar Form 5472 (15 de abril)</li>
+          <li style="display:flex;align-items:center;gap:10px;padding:6px 0;font-size:12.5px;"><span style="width:18px;height:18px;border:2px solid var(--navy);border-radius:3px;flex-shrink:0;display:inline-block;"></span>Agendar renovación anual ($60)</li>
+        </ul>
+        <h3 class="sub-title" style="margin-top:14px;">📈 Fase 4: Crédito y Escalada</h3>
+        <ul style="list-style:none;">
+          <li style="display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px dashed #e2e8f0;font-size:12.5px;"><span style="width:18px;height:18px;border:2px solid var(--navy);border-radius:3px;flex-shrink:0;display:inline-block;"></span>Registrar DUNS Number (dnb.com)</li>
+          <li style="display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px dashed #e2e8f0;font-size:12.5px;"><span style="width:18px;height:18px;border:2px solid var(--navy);border-radius:3px;flex-shrink:0;display:inline-block;"></span>Abrir cuentas Net 30 (Uline, Quill)</li>
+          <li style="display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px dashed #e2e8f0;font-size:12.5px;"><span style="width:18px;height:18px;border:2px solid var(--navy);border-radius:3px;flex-shrink:0;display:inline-block;"></span>Solicitar tarjeta Brex o Ramp</li>
+          <li style="display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px dashed #e2e8f0;font-size:12.5px;"><span style="width:18px;height:18px;border:2px solid var(--navy);border-radius:3px;flex-shrink:0;display:inline-block;"></span>Alcanzar Paydex Score 80+</li>
+          <li style="display:flex;align-items:center;gap:10px;padding:6px 0;font-size:12.5px;"><span style="width:18px;height:18px;border:2px solid var(--gold);border-radius:3px;flex-shrink:0;display:inline-block;background:rgba(245,166,35,0.1);"></span><strong>Agendar asesoría 1:1 gratuita ⭐</strong></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">41</div></div>
+</div>
+
+<!-- ==================== PÁG 42 — Guía por país LATAM ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content">
+    <div class="section-tag">Referencia por País</div>
+    <h1 class="page-title">Guía por País: Cómo Aplica en tu Contexto</h1>
+    <p class="page-subtitle">Consideraciones específicas para Colombia, México, Argentina, Perú y más</p>
+    <table>
+      <thead><tr><th>País</th><th>Ventajas clave de tener LLC</th><th>Consideración fiscal local</th><th>Flujo recomendado</th></tr></thead>
+      <tbody>
+        <tr class="gold-row"><td><strong>Colombia</strong></td><td>Escapa retención en la fuente. Cobra USD directo. Tasas de cambio favorables.</td><td>Declara renta colombiana sobre ingresos recibidos. Usa DIAN correctamente.</td><td>Mercury → Wise → Bancolombia/Nequi</td></tr>
+        <tr><td><strong>México</strong></td><td>SAT no puede retener lo que está en Mercury. Opera en USD con clientes americanos.</td><td>Obligado a declarar al SAT. RFC activo. Evalúa con contador local.</td><td>Mercury → Wise → BBVA México</td></tr>
+        <tr class="gold-row"><td><strong>Argentina</strong></td><td>Protección máxima del dólar. Cepo cambiario no aplica a LLC en USA.</td><td>AFIP tiene reglas complejas. Indispensable contador argentino especializado.</td><td>Mercury (guarda USD) → Wise solo lo necesario</td></tr>
+        <tr><td><strong>Perú</strong></td><td>Cobra en USD sin retenciones bancarias. Acceso a clientes internacionales.</td><td>SUNAT — declara como renta de fuente extranjera. Tasa efectiva moderada.</td><td>Mercury → Wise → Interbank/BCP</td></tr>
+        <tr><td><strong>Ecuador</strong></td><td>País dolarizado — LLC complementaria. Protección legal y acceso a crédito USA.</td><td>SRI — declara ingresos del exterior. Tasas razonables.</td><td>Mercury → Wise → Banco Pichincha</td></tr>
+        <tr><td><strong>Chile</strong></td><td>Cobra USD de clientes internacionales. Diversifica fuera del sistema bancario local.</td><td>SII — ingresos del exterior se declaran. Sistema tributario ordenado.</td><td>Mercury → Wise → Banco de Chile</td></tr>
+        <tr><td><strong>Venezuela</strong></td><td>Protección de activos en USD. Ingresos en dólares sin restricciones cambiarias.</td><td>SENIAT — consulta situación actual con asesor local. Contexto variable.</td><td>Mercury (mantén todo en USD)</td></tr>
+      </tbody>
+    </table>
+    <div class="warn-box"><strong>IMPORTANTE:</strong> Tener una LLC en USA no te exime de declarar impuestos en tu país de residencia. Siempre consulta con un contador local especializado en rentas del exterior antes de implementar tu estrategia fiscal.</div>
+    <div class="tip-box">💡 En tu asesoría 1:1 gratuita analizamos tu país específico y te ayudamos a entender exactamente cómo declarar y manejar tus ingresos en USD de forma correcta y legal. Sin surpresas.</div>
+    <div style="margin-top:14px;background:var(--navy);border-radius:10px;padding:16px 20px;text-align:center;color:white;">
+      <div style="font-size:13px;color:rgba(255,255,255,0.7);margin-bottom:8px;">¿Tu país no está en la lista o tienes una situación especial?</div>
+      <div style="font-size:15px;font-weight:700;color:var(--gold);">llevatunegocioausa@gmail.com</div>
+      <div style="font-size:11px;color:rgba(255,255,255,0.5);margin-top:4px;">Respuesta en menos de 24 horas · +800 empresarios asesorados en 15+ países</div>
+    </div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">42</div></div>
+</div>
+
+<!-- ==================== PÁG 43 — PÁGINA FINAL: Bonos + Acción ==================== -->
+<div class="page">
+  <div class="page-header"><span class="brand">Lleva tu Negocio a USA</span><span>llevatunegocioausa@gmail.com</span></div>
+  <div class="page-content" style="padding-top:22px;">
+    <div class="section-tag">Página Final — Bonos Incluidos</div>
+    <h1 class="page-title">Todo lo que Incluye tu Guía</h1>
+    <p class="page-subtitle">Haz clic en el botón de abajo y empieza hoy mismo</p>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin:16px 0;">
+      <div class="bonus-card" style="border-color:var(--gold);">
+        <div class="bonus-num">Bono #1</div>
+        <h3 style="font-size:14px;">🎯 Asesoría 1:1 Gratuita</h3>
+        <p style="font-size:12px;">Sesión privada con especialista en empresas USA. Analizamos tu caso, recomendamos estructura y resolvemos todas tus dudas.</p>
+        <div style="margin-top:8px;font-size:11px;color:var(--gray);"><span style="text-decoration:line-through;">Valor: $200 USD</span> → <strong style="color:var(--gold2);">GRATIS</strong></div>
+      </div>
+      <div class="bonus-card" style="border-color:var(--blue);">
+        <div class="bonus-num" style="background:var(--blue);color:white;">Bono #2</div>
+        <h3 style="font-size:14px;">🏦 Lista 20+ Bancos y Fintechs</h3>
+        <p style="font-size:12px;">Curada con 20+ opciones para no residentes. Clasificadas por: aceptan extranjeros, tienen Zelle, apertura online.</p>
+        <div style="margin-top:8px;font-size:11px;color:var(--gray);">Actualizada regularmente</div>
+      </div>
+      <div class="bonus-card" style="border-color:var(--green);">
+        <div class="bonus-num" style="background:var(--green);color:white;">Bono #3</div>
+        <h3 style="font-size:14px;">♾️ Actualizaciones de por Vida</h3>
+        <p style="font-size:12px;">Las leyes cambian. Tú siempre tendrás lo más reciente. Nuevos módulos y casos prácticos incluidos sin costo adicional.</p>
+        <div style="margin-top:8px;font-size:11px;color:var(--gray);">Valor: Incalculable</div>
+      </div>
+    </div>
+
+    <div style="background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);border-radius:14px;padding:24px 28px;text-align:center;color:white;border:1px solid rgba(245,166,35,0.3);margin-top:4px;">
+      <div style="font-family:'Playfair Display',serif;font-size:24px;color:var(--gold);font-weight:700;margin-bottom:8px;">¿Listo para empezar?</div>
+      <p style="color:rgba(255,255,255,0.75);font-size:13px;margin-bottom:4px;">La diferencia entre los que facturan en dólares y los que siguen atascados</p>
+      <p style="color:white;font-size:14px;font-weight:700;margin-bottom:16px;">no es el talento — es la <span style="color:var(--gold);">decisión de actuar.</span></p>
+      <div style="display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margin-bottom:16px;">
+        <div style="font-size:12px;color:rgba(255,255,255,0.6);">✅ Sin vivir en USA</div>
+        <div style="font-size:12px;color:rgba(255,255,255,0.6);">✅ Sin ser ciudadano</div>
+        <div style="font-size:12px;color:rgba(255,255,255,0.6);">✅ 100% Legal</div>
+        <div style="font-size:12px;color:rgba(255,255,255,0.6);">✅ Asesoría gratuita incluida</div>
+      </div>
+      <a href="https://pay.hotmart.com/G105528540G?off=o3um5hwo&checkoutMode=10" style="display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;font-size:16px;padding:15px 40px;border-radius:50px;text-decoration:none;letter-spacing:0.3px;box-shadow:0 6px 24px rgba(245,166,35,0.4);">Obtener la Guía Completa — $15 USD →</a>
+      <div style="margin-top:14px;font-size:14px;color:var(--gold);font-weight:600;">📧 llevatunegocioausa@gmail.com</div>
+      <div style="margin-top:4px;font-size:11px;color:rgba(255,255,255,0.4);">Respuesta en &lt; 24 hrs · +800 empresarios · 15+ países · 5 años de experiencia</div>
+    </div>
+
+    <div style="margin-top:14px;text-align:center;padding:10px;border-top:1px solid var(--light);">
+      <div style="font-family:'Playfair Display',serif;font-size:14px;color:var(--navy);font-weight:700;">Lleva tu Negocio a <span style="color:var(--gold);">USA</span></div>
+      <div style="font-size:10px;color:var(--gray);margin-top:3px;">© 2026 Lleva tu Negocio a USA — Todos los derechos reservados</div>
+      <div style="font-size:10px;color:var(--gray);margin-top:2px;">llevatunegocioausa@gmail.com · usa-llc-path.lovable.app</div>
+    </div>
+  </div>
+  <div class="page-footer"><span class="brand" style="color:var(--gold);font-weight:700;font-size:10px;">Lleva tu Negocio a USA</span><span>© 2026 — Todos los derechos reservados</span><div class="pnum">43</div></div>
+</div>
+
+</body>
+</html>
